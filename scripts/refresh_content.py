@@ -44,7 +44,7 @@ def load_json(path, fallback):
     return fallback
 
 def fetch_gemini_questions(api_key):
-    model = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+    model = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
     payload = json.dumps({
         "contents": [{"parts": [{"text": PROMPT}]}],
