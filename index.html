@@ -1441,7 +1441,7 @@
         if (!Array.isArray(list)) throw new Error('Invalid feed format');
         const seen = new Set(getAllQuestions().map(q => q.q.trim().toLowerCase()));
         let added = 0;
-        list.slice(0, 200).forEach((item, i) => {
+        list.slice(0, 2000).forEach((item, i) => {
           if (!item || typeof item !== 'object' || !item.q || !Array.isArray(item.opts) || item.opts.length < 2 || item.opts.length > 6 || typeof item.ans !== 'number' || item.ans < 0 || item.ans >= item.opts.length) return;
           const qStr = String(item.q).slice(0, 800);
           if (seen.has(qStr.trim().toLowerCase())) return;
