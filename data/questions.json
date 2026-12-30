@@ -1,0 +1,13 @@
+[
+  {
+    "id": "seed_1",
+    "subject": "Medical & BDS Knowledge",
+    "topic": "Pharmacology",
+    "priority": "P1",
+    "variation": "LA Maximum Dose",
+    "q": "What is the typical maximum recommended dose of 2% Lignocaine WITH 1:100,000 adrenaline in a healthy adult?",
+    "opts": ["2 mg/kg (max 150 mg)", "4.4 mg/kg (max 300 mg)", "7 mg/kg (max 500 mg)", "10 mg/kg (max 700 mg)"],
+    "ans": 2,
+    "exp": "With adrenaline, 2% lignocaine max dose is ~7 mg/kg (capped around 500 mg); without adrenaline it is ~4.4 mg/kg (max 300 mg)."
+  }
+]
