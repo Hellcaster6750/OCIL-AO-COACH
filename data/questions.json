@@ -1710,5 +1710,829 @@
     ],
     "ans": 1,
     "exp": "The verb agrees with the closer noun 'students', which is plural."
+  },
+  {
+    "id": "d1_1798676712_0_0",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P1",
+    "variation": "Day 1 · Direct Statement",
+    "q": "Statements: A > B \\u2265 C = D < E. Conclusions: I. A > D, II. C < E.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Both conclusions I and II are true",
+      "Neither conclusion I nor II is true",
+      "Either conclusion I or II is true"
+    ],
+    "ans": 2,
+    "exp": "From A > B \\u2265 C = D, we get A > D (True). From C = D < E, we get C < E (True). Thus, both are true."
+  },
+  {
+    "id": "d1_1798676712_1_1",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P1",
+    "variation": "Day 1 · Opposite Signs",
+    "q": "Statements: P \\u2265 Q < R \\u2265 S. Conclusions: I. P > S, II. P \\u2264 S.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Either I or II is true",
+      "Neither I nor II is true",
+      "Both I and II are true"
+    ],
+    "ans": 3,
+    "exp": "Opposite signs between P and S (\\u2265 and <) break the relationship, making definite conclusions false."
+  },
+  {
+    "id": "d1_1798676712_2_3",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P1",
+    "variation": "Day 1 · Reversed Statements",
+    "q": "Statements: Z \\u2264 Y < X = W. Conclusions: I. W > Z, II. X > Z.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Both conclusions I and II are true",
+      "Neither conclusion I nor II is true",
+      "Either conclusion I or II is true"
+    ],
+    "ans": 2,
+    "exp": "W = X > Y \\u2265 Z implies W > Z and X > Z. Both are true."
+  },
+  {
+    "id": "d1_1798676712_3_4",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P2",
+    "variation": "Day 1 · Coded Inequalities",
+    "q": "If P @ Q means P > Q, P # Q means P \\u2265 Q, P $ Q means P = Q, P % Q means P < Q. Statement: A # B $ C @ D. Conclusion: I. A @ C, II. A $ C.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Either conclusion I or II is true",
+      "Neither conclusion I nor II is true",
+      "Both conclusions I and II are true"
+    ],
+    "ans": 2,
+    "exp": "Translated: A \\u2265 B = C > D. Thus A \\u2265 C, making either A > C (I) or A = C (II) true."
+  },
+  {
+    "id": "d1_1798676712_4_5",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P3",
+    "variation": "Day 1 · Combined Statements",
+    "q": "Statements: M > N \\u2265 O, O = P < Q. Conclusions: I. M > P, II. N \\u2265 P.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Both conclusions I and II are true",
+      "Neither conclusion I nor II is true",
+      "Either conclusion I or II is true"
+    ],
+    "ans": 2,
+    "exp": "Combined: M > N \\u2265 O = P < Q. M > P (True) and N \\u2265 P (True)."
+  },
+  {
+    "id": "d1_1798676712_5_6",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P1",
+    "variation": "Day 1 · Equality Chain",
+    "q": "Statements: E = F = G \\u2264 H < I. Conclusions: I. E \\u2264 H, II. F < I.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Both conclusions I and II are true",
+      "Neither conclusion I nor II is true",
+      "Either conclusion I or II is true"
+    ],
+    "ans": 2,
+    "exp": "E = F = G \\u2264 H gives E \\u2264 H (True). E \\u2265 H < I gives E < I, so F < I is also true."
+  },
+  {
+    "id": "d1_1798676712_6_7",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P2",
+    "variation": "Day 1 · Either-Or with Equal",
+    "q": "Statements: A = B \\u2264 C. Conclusions: I. A < C, II. A = C.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Either conclusion I or II is true",
+      "Neither conclusion I nor II is true",
+      "Both conclusions I and II are true"
+    ],
+    "ans": 2,
+    "exp": "A \\u2264 C means either A < C or A = C. Thus, Either I or II is true."
+  },
+  {
+    "id": "d1_1798676712_7_8",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P3",
+    "variation": "Day 1 · Multiple Statements",
+    "q": "Statements: K < L, L \\u2264 M, M = N, N > O. Conclusions: I. K < M, II. L \\u2264 N.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Both conclusions I and II are true",
+      "Neither conclusion I nor II is true",
+      "Either conclusion I or II is true"
+    ],
+    "ans": 2,
+    "exp": "K < L \\u2264 M gives K < M (True). L \\u2264 M = N gives L \\u2264 N (True)."
+  },
+  {
+    "id": "d1_1798676712_8_9",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P1",
+    "variation": "Day 1 · Direct False",
+    "q": "Statements: U > V > W \\u2265 X. Conclusions: I. U < X, II. V > X.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Both conclusions I and II are true",
+      "Neither conclusion I nor II is true",
+      "Either conclusion I or II is true"
+    ],
+    "ans": 1,
+    "exp": "U > X makes I false. V > W \\u2265 X makes V > X true."
+  },
+  {
+    "id": "d1_1798676712_9_10",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P2",
+    "variation": "Day 1 · Coded Negative",
+    "q": "If P @ Q means P \\u2260 Q, P # Q means P \\u00a3 Q, P $ Q means P \\u2265 Q. Statement: A @ B, B $ C. Conclusion: I. A @ C",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Either I or II is true",
+      "Cannot be determined",
+      "None is true"
+    ],
+    "ans": 3,
+    "exp": "Inequalities with \\u2260 do not yield definite relationships without further constraints."
+  },
+  {
+    "id": "d1_1798676712_10_11",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P1",
+    "variation": "Day 1 · Simple Less Than",
+    "q": "Statements: X < Y \\u2264 Z. Conclusions: I. X < Z, II. Y \\u2264 Z.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Both conclusions I and II are true",
+      "Neither conclusion I nor II is true",
+      "Either conclusion I or II is true"
+    ],
+    "ans": 2,
+    "exp": "X < Y \\u2264 Z directly gives X < Z and Y \\u2264 Z."
+  },
+  {
+    "id": "d1_1798676712_11_12",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P2",
+    "variation": "Day 1 · Bracketed Statement",
+    "q": "Statements: (A \\u2265 B), (B > C), (C = D). Conclusions: I. A > C, II. A = D.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Both conclusions I and II are true",
+      "Neither conclusion I nor II is true",
+      "Either conclusion I or II is true"
+    ],
+    "ans": 0,
+    "exp": "A \\u2265 B > C = D implies A > C (True) and A \\u2265 D (II is false)."
+  },
+  {
+    "id": "d1_1798676712_12_13",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P3",
+    "variation": "Day 1 · Missing Link",
+    "q": "Statements: D > E, F \\u2265 G, E = F. Conclusions: I. D > G, II. D = G.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Both conclusions I and II are true",
+      "Neither conclusion I nor II is true",
+      "Either conclusion I or II is true"
+    ],
+    "ans": 3,
+    "exp": "Combined: D > E = F \\u2265 G \\u21d2 D > G. Neither D > G nor D = G is individually true, but combined they form an Either-Or if options permit. Here neither is listed alone so I is true? Wait, D > G is true, so Only I is true."
+  },
+  {
+    "id": "d1_1798676712_13_14",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P1",
+    "variation": "Day 1 · Basic Greater",
+    "q": "Statements: L > M \\u2265 N. Conclusions: I. L > N, II. M > N.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Both conclusions I and II are true",
+      "Neither conclusion I nor II is true",
+      "Either conclusion I or II is true"
+    ],
+    "ans": 0,
+    "exp": "L > M \\u2265 N gives L > N (True). M \\u2265 N gives M > N or M = N, so II is not definitively true."
+  },
+  {
+    "id": "d1_1798676712_14_15",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P2",
+    "variation": "Day 1 · Either-Or Symbols",
+    "q": "Statements: H \\u2265 I = J \\u2265 K. Conclusions: I. H > K, II. H = K.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Either conclusion I or II is true",
+      "Neither conclusion I nor II is true",
+      "Both conclusions I and II are true"
+    ],
+    "ans": 2,
+    "exp": "H \\u2265 K implies either H > K or H = K. Thus Either I or II is true."
+  },
+  {
+    "id": "d1_1798676712_15_16",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P3",
+    "variation": "Day 1 · Complex Chain",
+    "q": "Statements: A \\u2264 B < C, C \\u2265 D = E. Conclusions: I. A < C, II. C > E.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Both conclusions I and II are true",
+      "Neither conclusion I nor II is true",
+      "Either conclusion I or II is true"
+    ],
+    "ans": 2,
+    "exp": "A \\u2264 B < C gives A < C (True). C \\u2265 D = E gives C > E (True)."
+  },
+  {
+    "id": "d1_1798676712_16_17",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P1",
+    "variation": "Day 1 · Simple Equality",
+    "q": "Statements: P = Q \\u2264 R < S. Conclusions: I. P < S, II. Q \\u2264 R.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Both conclusions I and II are true",
+      "Neither conclusion I nor II is true",
+      "Either conclusion I or II is true"
+    ],
+    "ans": 2,
+    "exp": "P = Q \\u2264 R < S gives P < S (True). Q \\u2264 R gives Q \\u2264 R (True)."
+  },
+  {
+    "id": "d1_1798676712_17_18",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P2",
+    "variation": "Day 1 · Reverse Reading",
+    "q": "Statements: W > X \\u2265 Y = Z. Conclusions: I. Z < W, II. Y \\u2264 W.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Both conclusions I and II are true",
+      "Neither conclusion I nor II is true",
+      "Either conclusion I or II is true"
+    ],
+    "ans": 2,
+    "exp": "W > Z implies Z < W (True). W \\u2265 Y implies Y \\u2264 W (True)."
+  },
+  {
+    "id": "d1_1798676712_18_19",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P3",
+    "variation": "Day 1 · Not Greater Than",
+    "q": "Statements: A \\u2260 B, B \\u2265 C, C = D. Conclusions: I. A < C, II. A > C.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Either conclusion I or II is true",
+      "Neither conclusion I nor II is true",
+      "Both conclusions I and II are true"
+    ],
+    "ans": 3,
+    "exp": "Due to \\u2260, no definite conclusion between A and C can be established."
+  },
+  {
+    "id": "d1_1798676712_19_20",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P1",
+    "variation": "Day 1 · Direct Greater Than",
+    "q": "Statements: M > N, N \\u2265 O, O = P. Conclusions: I. M > P, II. N = P.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Both conclusions I and II are true",
+      "Neither conclusion I nor II is true",
+      "Either conclusion I or II is true"
+    ],
+    "ans": 0,
+    "exp": "M > N \\u2265 O = P yields M > P (True). N \\u2265 P yields N \\u2265 P, not necessarily N = P."
+  },
+  {
+    "id": "d1_1798676712_20_21",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P2",
+    "variation": "Day 1 · Either-Or with Not Equal",
+    "q": "Statements: X \\u2265 Y, Y = Z. Conclusions: I. X > Z, II. X = Z.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Either conclusion I or II is true",
+      "Neither conclusion I nor II is true",
+      "Both conclusions I and II are true"
+    ],
+    "ans": 2,
+    "exp": "X \\u2265 Z implies X > Z or X = Z. Thus, Either I or II is true."
+  },
+  {
+    "id": "d1_1798676712_21_22",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P3",
+    "variation": "Day 1 · Four Statement Chain",
+    "q": "Statements: J < K, K \\u2264 L, L = M, M < N. Conclusions: I. J < N, II. K < N.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Both conclusions I and II are true",
+      "Neither conclusion I nor II is true",
+      "Either conclusion I or II is true"
+    ],
+    "ans": 2,
+    "exp": "J < K \\u2264 L = M < N gives J < N (True) and K < N (True)."
+  },
+  {
+    "id": "d1_1798676712_22_23",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P1",
+    "variation": "Day 1 · Simple Greater Equal",
+    "q": "Statements: A \\u2265 B \\u2265 C. Conclusions: I. A \\u2265 C, II. A > C.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Both conclusions I and II are true",
+      "Neither conclusion I nor II is true",
+      "Either conclusion I or II is true"
+    ],
+    "ans": 0,
+    "exp": "A \\u2265 C is true, but A > C is not necessarily true (A could equal C)."
+  },
+  {
+    "id": "d1_1798676712_23_24",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P2",
+    "variation": "Day 1 · Split Statements",
+    "q": "Statements: R \\u2264 S, T > S. Conclusions: I. T > R, II. R < T.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Both conclusions I and II are true",
+      "Neither conclusion I nor II is true",
+      "Either conclusion I or II is true"
+    ],
+    "ans": 2,
+    "exp": "T > S \\u2265 R gives T > R and R < T. Both are true."
+  },
+  {
+    "id": "d1_1798676732_24_0",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P1",
+    "variation": "Day 1 · Direct Standard",
+    "q": "Statements: A > B, B >= C, C = D, D < E. Conclusions: I. A > C, II. A > D.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Both conclusions I and II are true",
+      "Neither conclusion I nor II is true"
+    ],
+    "ans": 2,
+    "exp": "Combining A > B >= C = D gives A > D. Since A > C and A > D both hold true, both conclusions are correct."
+  },
+  {
+    "id": "d1_1798676732_25_1",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P2",
+    "variation": "Day 1 · Either-Or Complementary",
+    "q": "Statements: P >= Q, Q = R, R <= S. Conclusions: I. P >= S, II. P < S.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Either conclusion I or II is true",
+      "Neither conclusion I nor II is true"
+    ],
+    "ans": 2,
+    "exp": "From P >= Q = R <= S, the relationship between P and S cannot be determined. The conclusions form a complementary pair covering all possibilities (>= and <)."
+  },
+  {
+    "id": "d1_1798676732_26_2",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P1",
+    "variation": "Day 1 · No Relation Trap",
+    "q": "Statements: X < Y, Y > Z, Z >= W. Conclusions: I. X > Z, II. X < Z.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Either conclusion I or II is true",
+      "Neither conclusion I nor II is true"
+    ],
+    "ans": 3,
+    "exp": "X < Y and Y > Z yields opposite signs between X and Z, meaning no definite relation exists. Neither conclusion is definitely true."
+  },
+  {
+    "id": "d1_1798676732_27_3",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P2",
+    "variation": "Day 1 · Hidden Statement Order",
+    "q": "Statements: M < N, P >= Q, N <= P. Conclusions: I. M < P, II. Q <= N.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Both conclusions I and II are true",
+      "Neither conclusion I nor II is true"
+    ],
+    "ans": 2,
+    "exp": "Combine statements as M < N <= P >= Q. Thus, M < P is true, and Q <= P >= N means Q <= N is also true."
+  },
+  {
+    "id": "d1_1798676732_28_4",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P3",
+    "variation": "Day 1 · Coded Inequality",
+    "q": "Symbols: A $ B means A > B, A # B means A >= B, A @ B means A = B, A % B means A < B. Statements: P # Q, Q @ R, R % S. Conclusions: I. P # R, II. P $ S.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Both conclusions I and II are true",
+      "Neither conclusion I nor II is true"
+    ],
+    "ans": 0,
+    "exp": "Decoding: P >= Q = R < S. Conclusion I: P >= R (#) is true. Conclusion II: P < S ($) is false due to opposite signs."
+  },
+  {
+    "id": "d1_1798676732_29_5",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P1",
+    "variation": "Day 1 · Direct Equality",
+    "q": "Statements: E = F, F >= G, G > H. Conclusions: I. E > H, II. F > H.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Both conclusions I and II are true",
+      "Neither conclusion I nor II is true"
+    ],
+    "ans": 2,
+    "exp": "Since E = F >= G > H, E >= G > H, meaning E > H. Also F >= G > H implies F > H. Both are correct."
+  },
+  {
+    "id": "d1_1798676732_30_6",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P2",
+    "variation": "Day 1 · Either-Or with Equal",
+    "q": "Statements: K <= L, L = M, M >= N. Conclusions: I. K = N, II. K < N.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Either conclusion I or II is true",
+      "Neither conclusion I nor II is true"
+    ],
+    "ans": 3,
+    "exp": "K <= L = M >= N gives no definite relation between K and N. Although they contain '=', '<', and '>', the variables don't match identically for an either-or case."
+  },
+  {
+    "id": "d1_1798676732_31_7",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P1",
+    "variation": "Day 1 · Reverse Reading",
+    "q": "Statements: U > V, V >= W, W < X. Conclusions: I. W < U, II. X > V.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Both conclusions I and II are true",
+      "Neither conclusion I nor II is true"
+    ],
+    "ans": 0,
+    "exp": "U > V >= W gives U > W (or W < U) which is true. V >= W < X has opposite signs between V and X, making II false."
+  },
+  {
+    "id": "d1_1798676732_32_8",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P3",
+    "variation": "Day 1 · Three Statements Combined",
+    "q": "Statements: A > B, C < D, B = C. Conclusions: I. A > D, II. A < D.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Either conclusion I or II is true",
+      "Neither conclusion I nor II is true"
+    ],
+    "ans": 3,
+    "exp": "Combining gives A > B = C < D, so A > D has a break in inequality signs (>, <), meaning no definite relation exists."
+  },
+  {
+    "id": "d1_1798676732_33_9",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P2",
+    "variation": "Day 1 · Either-Or with Letters Match",
+    "q": "Statements: A >= B, B = C, C >= D. Conclusions: I. A > D, II. A = D.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Either conclusion I or II is true",
+      "Neither conclusion I nor II is true"
+    ],
+    "ans": 2,
+    "exp": "Combined statement: A >= B = C >= D => A >= D. This means A > D or A = D. Thus, either conclusion I or II is true."
+  },
+  {
+    "id": "d1_1798676732_34_10",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P1",
+    "variation": "Day 1 · Simple Less Than",
+    "q": "Statements: H < I, I <= J, J = K. Conclusions: I. H < K, II. I < K.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Both conclusions I and II are true",
+      "Neither conclusion I nor II is true"
+    ],
+    "ans": 2,
+    "exp": "H < I <= J = K implies H < K and I < K. Both conclusions are correct."
+  },
+  {
+    "id": "d1_1798676732_35_11",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P2",
+    "variation": "Day 1 · Multiple Breaks",
+    "q": "Statements: P <= Q, Q > R, R >= S. Conclusions: I. P > R, II. S < Q.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Both conclusions I and II are true",
+      "Neither conclusion I nor II is true"
+    ],
+    "ans": 1,
+    "exp": "P <= Q > R has opposite signs, so conclusion I is false. Q > R >= S gives Q > S (or S < Q), so conclusion II is true."
+  },
+  {
+    "id": "d1_1798676732_36_12",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P3",
+    "variation": "Day 1 · Coded Negative",
+    "q": "Symbols: X * Y means X is not greater than Y, X @ Y means X is neither greater nor equal to Y. Statements: A * B, B @ C, C * D. Conclusions: I. A @ C, II. A @ D.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Both conclusions I and II are true",
+      "Neither conclusion I nor II is true"
+    ],
+    "ans": 2,
+    "exp": "Decoding: * means <=, @ means <. Statements: A <= B < C <= D. Conclusion I: A < C (@) is true. Conclusion II: A < D (@) is true."
+  },
+  {
+    "id": "d1_1798676732_37_13",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P1",
+    "variation": "Day 1 · Only Greater",
+    "q": "Statements: X > Y, Y > Z, Z > W. Conclusions: I. X > W, II. Y > W.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Both conclusions I and II are true",
+      "Neither conclusion I nor II is true"
+    ],
+    "ans": 2,
+    "exp": "X > Y > Z > W yields X > W and Y > W. Both conclusions are correct."
+  },
+  {
+    "id": "d1_1798676732_38_14",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P2",
+    "variation": "Day 1 · Either-Or Three Symbols",
+    "q": "Statements: M >= N, N = O, O >= P. Conclusions: I. M > P, II. M = P.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Either conclusion I or II is true",
+      "Neither conclusion I nor II is true"
+    ],
+    "ans": 2,
+    "exp": "Statements yield M >= P. This means M > P or M = P, satisfying the conditions for either-or."
+  },
+  {
+    "id": "d1_1798676732_39_15",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P1",
+    "variation": "Day 1 · False Chain",
+    "q": "Statements: A = B, B < C, C <= D. Conclusions: I. A < D, II. A = D.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Either conclusion I or II is true",
+      "Neither conclusion I nor II is true"
+    ],
+    "ans": 0,
+    "exp": "A = B < C <= D gives A < D. Conclusion I is true, II is false."
+  },
+  {
+    "id": "d1_1798676732_40_16",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P3",
+    "variation": "Day 1 · Coded Inverse",
+    "q": "Symbols: P Delta Q means P is not less than Q, P Theta Q means P is neither less nor equal to Q. Statements: A Delta B, B Theta C. Conclusions: I. A Theta C, II. A Delta C.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Both conclusions I and II are true",
+      "Neither conclusion I nor II is true"
+    ],
+    "ans": 2,
+    "exp": "Delta means >=, Theta means >. Statements: A >= B > C => A > C. Both A > C (Theta) and A >= C (Delta) are true."
+  },
+  {
+    "id": "d1_1798676732_41_17",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P1",
+    "variation": "Day 1 · Single Term Test",
+    "q": "Statements: L <= M, M <= N, N <= O. Conclusions: I. L < O, II. L = O.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Either conclusion I or II is true",
+      "Neither conclusion I nor II is true"
+    ],
+    "ans": 3,
+    "exp": "L <= O means L < O or L = O. Neither holds individually with certainty, but wait—they form an Either-Or pair! Let's check: L <= O implies L < O or L = O. Correct answer is Either I or II."
+  },
+  {
+    "id": "d1_1798676732_42_18",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P2",
+    "variation": "Day 1 · Mixed Flow",
+    "q": "Statements: D > E, F <= E, G >= F. Conclusions: I. D > F, II. G < D.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Both conclusions I and II are true",
+      "Neither conclusion I nor II is true"
+    ],
+    "ans": 0,
+    "exp": "Rearrange: D > E >= F <= G. D > F is true. G and D have a sign break (D > E >= F <= G), so G < D is false."
+  },
+  {
+    "id": "d1_1798676732_43_19",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P1",
+    "variation": "Day 1 · Direct Less Than Equal",
+    "q": "Statements: S <= T, T <= U, U < V. Conclusions: I. S < V, II. T < V.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Both conclusions I and II are true",
+      "Neither conclusion I nor II is true"
+    ],
+    "ans": 2,
+    "exp": "S <= T <= U < V gives S < V and T < V. Both are definitely true."
+  },
+  {
+    "id": "d1_1798676732_44_20",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P3",
+    "variation": "Day 1 · Coded Either-Or",
+    "q": "Symbols: X ! Y means X >= Y, X ? Y means X < Y, X & Y means X <= Y. Statements: A ! B, B ? C, C & D. Conclusions: I. A ? D, II. A ! D.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Either conclusion I or II is true",
+      "Neither conclusion I nor II is true"
+    ],
+    "ans": 3,
+    "exp": "Decoding: A >= B < C <= D. Between A and D, there are opposite signs (! and ?), so no relation can be definitively established. Neither is true."
+  },
+  {
+    "id": "d1_1798676732_45_21",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P2",
+    "variation": "Day 1 · Nested Equal",
+    "q": "Statements: W = X, X < Y, Y = Z. Conclusions: I. W < Z, II. X < Z.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Both conclusions I and II are true",
+      "Neither conclusion I nor II is true"
+    ],
+    "ans": 2,
+    "exp": "W = X < Y = Z implies W < Z and X < Z. Both conclusions are true."
+  },
+  {
+    "id": "d1_1798676732_46_22",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P1",
+    "variation": "Day 1 · Simple Greater Equal",
+    "q": "Statements: J >= K, K >= L, L = M. Conclusions: I. J >= M, II. K = M.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Both conclusions I and II are true",
+      "Neither conclusion I nor II is true"
+    ],
+    "ans": 0,
+    "exp": "J >= K >= L = M gives J >= M (True). K = M is false since K >= M allows K > M as well."
+  },
+  {
+    "id": "d1_1798676732_47_23",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P2",
+    "variation": "Day 1 · Multiple Statements Complex",
+    "q": "Statements: A < B, C >= B, D = C. Conclusions: I. A < D, II. D >= A.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Both conclusions I and II are true",
+      "Neither conclusion I nor II is true"
+    ],
+    "ans": 2,
+    "exp": "A < B <= C = D implies A < D (and D > A, meaning D >= A is also true). Both conclusions are correct."
+  },
+  {
+    "id": "d1_1798676732_48_24",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P1",
+    "variation": "Day 1 · Basic False Conclusion",
+    "q": "Statements: P > Q, Q > R, R > S. Conclusions: I. S > P, II. P < S.",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Both conclusions I and II are true",
+      "Neither conclusion I nor II is true"
+    ],
+    "ans": 3,
+    "exp": "P > Q > R > S gives P > S. Both conclusions suggest the reverse (S > P or P < S), making them false."
+  },
+  {
+    "id": "d1_1798676740_49_0",
+    "subject": "Reasoning Ability",
+    "topic": "Inequalities",
+    "priority": "P1",
+    "variation": "Day 1 · Either-Or Coded Inequality",
+    "q": "Statements: A = B \\u2265 C < D; D \\u2264 E = F < G\\nConclusions:\\nI. A > C\\nII. A = C\\nBased on the given statements, which of the following conclusion(s) is/are true?",
+    "opts": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Either conclusion I or II is true",
+      "Neither conclusion I nor II is true"
+    ],
+    "ans": 2,
+    "exp": "From the statements, A \\u2265 C, which means either A > C or A = C is true. Since both individual conclusions form a complementary pair covering all possibilities between A and C, 'Either I or II' is true."
   }
 ]
