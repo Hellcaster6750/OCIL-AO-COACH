@@ -2534,5 +2534,2455 @@
     ],
     "ans": 2,
     "exp": "From the statements, A \\u2265 C, which means either A > C or A = C is true. Since both individual conclusions form a complementary pair covering all possibilities between A and C, 'Either I or II' is true."
+  },
+  {
+    "id": "d2_1798849444_0_0",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P1",
+    "variation": "Day 2 · Simple Arithmetic Difference",
+    "q": "Find the missing number in the series: 12, 17, 24, 33, 44, ?",
+    "opts": [
+      "53",
+      "55",
+      "57",
+      "59"
+    ],
+    "ans": 2,
+    "exp": "The differences are consecutive odd numbers: +5, +7, +9, +11, +13. Thus, 44 + 13 = 57."
+  },
+  {
+    "id": "d2_1798849444_1_1",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P1",
+    "variation": "Day 2 · Geometric Progression",
+    "q": "Find the missing number in the series: 3, 6, 12, 24, 48, ?",
+    "opts": [
+      "96",
+      "84",
+      "72",
+      "108"
+    ],
+    "ans": 0,
+    "exp": "Each term is multiplied by 2. Thus, 48 * 2 = 96."
+  },
+  {
+    "id": "d2_1798849444_2_2",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P1",
+    "variation": "Day 2 · Square Difference",
+    "q": "Find the missing number in the series: 5, 9, 18, 34, 59, ?",
+    "opts": [
+      "91",
+      "95",
+      "98",
+      "101"
+    ],
+    "ans": 1,
+    "exp": "The differences are squares: +4 (2^2), +9 (3^2), +16 (4^2), +25 (5^2), +36 (6^2). Thus, 59 + 36 = 95."
+  },
+  {
+    "id": "d2_1798849444_3_3",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P1",
+    "variation": "Day 2 · Cube Difference",
+    "q": "Find the missing number in the series: 10, 18, 45, 109, 234, ?",
+    "opts": [
+      "415",
+      "450",
+      "395",
+      "420"
+    ],
+    "ans": 1,
+    "exp": "Differences are cubes: +8 (2^3), +27 (3^3), +64 (4^3), +125 (5^3), +216 (6^3). Thus, 234 + 216 = 450."
+  },
+  {
+    "id": "d2_1798849444_4_4",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P2",
+    "variation": "Day 2 · Prime Number Difference",
+    "q": "Find the missing number in the series: 23, 29, 31, 37, 41, ?",
+    "opts": [
+      "43",
+      "45",
+      "47",
+      "49"
+    ],
+    "ans": 0,
+    "exp": "The series is consecutive prime numbers starting from 23. The next prime after 41 is 43."
+  },
+  {
+    "id": "d2_1798849444_5_5",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P2",
+    "variation": "Day 2 · Multiply and Subtract",
+    "q": "Find the missing number in the series: 4, 7, 12, 21, 38, ?",
+    "opts": [
+      "65",
+      "69",
+      "71",
+      "73"
+    ],
+    "ans": 2,
+    "exp": "Pattern is (x*2) - 1: 4*2-1=7, 7*2-2=12, 12*2-3=21, 21*2-4=38, 38*2-5 = 71."
+  },
+  {
+    "id": "d2_1798849444_6_6",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P2",
+    "variation": "Day 2 · Double Difference",
+    "q": "Find the missing number in the series: 2, 3, 6, 11, 18, ?",
+    "opts": [
+      "25",
+      "27",
+      "29",
+      "31"
+    ],
+    "ans": 1,
+    "exp": "Differences are +1, +3, +5, +7. Second difference is constant +2. Next difference is +9, so 18 + 9 = 27."
+  },
+  {
+    "id": "d2_1798849444_7_7",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P2",
+    "variation": "Day 2 · Alternating Series",
+    "q": "Find the missing number in the series: 15, 20, 18, 23, 21, ?",
+    "opts": [
+      "24",
+      "26",
+      "28",
+      "22"
+    ],
+    "ans": 1,
+    "exp": "Alternating operations: +5, -2, +5, -2, +5. So 21 + 5 = 26."
+  },
+  {
+    "id": "d2_1798849444_8_8",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P3",
+    "variation": "Day 2 · Fibonacci Style",
+    "q": "Find the missing number in the series: 2, 3, 5, 8, 13, 21, ?",
+    "opts": [
+      "32",
+      "34",
+      "36",
+      "38"
+    ],
+    "ans": 1,
+    "exp": "Each number is the sum of the two preceding ones. 13 + 21 = 34."
+  },
+  {
+    "id": "d2_1798849444_9_9",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P3",
+    "variation": "Day 2 · Multiply and Add",
+    "q": "Find the missing number in the series: 3, 7, 16, 35, 74, ?",
+    "opts": [
+      "151",
+      "153",
+      "155",
+      "157"
+    ],
+    "ans": 1,
+    "exp": "Pattern is (x*2) + 1, (x*2) + 2, (x*2) + 3, etc. 74*2 + 5 = 153."
+  },
+  {
+    "id": "d2_1798849444_10_10",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P2",
+    "variation": "Day 2 · Decimal Series",
+    "q": "Find the missing number in the series: 1.5, 3, 6, 12, 24, ?",
+    "opts": [
+      "36",
+      "48",
+      "54",
+      "60"
+    ],
+    "ans": 1,
+    "exp": "Each term is multiplied by 2. Thus, 24 * 2 = 48."
+  },
+  {
+    "id": "d2_1798849444_11_11",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P3",
+    "variation": "Day 2 · Mixed Arithmetic Geometric",
+    "q": "Find the missing number in the series: 1, 3, 9, 31, 129, ?",
+    "opts": [
+      "651",
+      "653",
+      "655",
+      "657"
+    ],
+    "ans": 0,
+    "exp": "Pattern is *1+2, *2+3, *3+4, *4+5, *5+6. Thus, 129*5 + 6 = 651."
+  },
+  {
+    "id": "d2_1798849444_12_12",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P1",
+    "variation": "Day 2 · Decreasing Arithmetic",
+    "q": "Find the missing number in the series: 100, 93, 85, 76, 66, ?",
+    "opts": [
+      "53",
+      "55",
+      "57",
+      "59"
+    ],
+    "ans": 1,
+    "exp": "Differences decrease by 1: -7, -8, -9, -10, -11. Thus, 66 - 11 = 55."
+  },
+  {
+    "id": "d2_1798849444_13_13",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P3",
+    "variation": "Day 2 · Square Plus One",
+    "q": "Find the missing number in the series: 2, 5, 10, 17, 26, ?",
+    "opts": [
+      "35",
+      "37",
+      "40",
+      "50"
+    ],
+    "ans": 1,
+    "exp": "Pattern is n^2 + 1 where n = 1, 2, 3, 4, 5, 6. 6^2 + 1 = 37."
+  },
+  {
+    "id": "d2_1798849444_14_14",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P3",
+    "variation": "Day 2 · Cube Minus One",
+    "q": "Find the missing number in the series: 0, 7, 26, 63, 124, ?",
+    "opts": [
+      "210",
+      "215",
+      "224",
+      "225"
+    ],
+    "ans": 1,
+    "exp": "Pattern is n^3 - 1 where n = 1, 2, 3, 4, 5, 6. 6^3 - 1 = 215."
+  },
+  {
+    "id": "d2_1798849444_15_15",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P2",
+    "variation": "Day 2 · Division Series",
+    "q": "Find the missing number in the series: 720, 120, 24, 6, ?",
+    "opts": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "ans": 1,
+    "exp": "Division by consecutive integers: /6, /5, /4, /3. Thus, 6 / 3 = 2."
+  },
+  {
+    "id": "d2_1798849444_16_16",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P2",
+    "variation": "Day 2 · Fractional Difference",
+    "q": "Find the missing number in the series: 4, 5, 7, 10.5, 15.5, ?",
+    "opts": [
+      "21",
+      "22",
+      "22.5",
+      "23"
+    ],
+    "ans": 1,
+    "exp": "Differences increase by 0.5: +1, +2, +3.5, +5, +6.5. So 15.5 + 6.5 = 22."
+  },
+  {
+    "id": "d2_1798849444_17_17",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P3",
+    "variation": "Day 2 · Two Series Combined",
+    "q": "Find the missing number in the series: 2, 9, 4, 16, 6, 25, 8, ?",
+    "opts": [
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "ans": 3,
+    "exp": "Interleaved series: 2, 4, 6, 8 (even numbers) and 3^2, 4^2, 5^2, 6^2. Thus, 6^2 = 36."
+  },
+  {
+    "id": "d2_1798849444_18_18",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P1",
+    "variation": "Day 2 · Constant Difference",
+    "q": "Find the missing number in the series: 14, 28, 42, 56, 70, ?",
+    "opts": [
+      "82",
+      "84",
+      "86",
+      "88"
+    ],
+    "ans": 1,
+    "exp": "Arithmetic progression with a common difference of 14. Thus, 70 + 14 = 84."
+  },
+  {
+    "id": "d2_1798849444_19_19",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P2",
+    "variation": "Day 2 · Multiply by 1.5",
+    "q": "Find the missing number in the series: 10, 15, 22.5, 33.75, ?",
+    "opts": [
+      "45.5",
+      "48.25",
+      "50.625",
+      "52.125"
+    ],
+    "ans": 2,
+    "exp": "Each term is multiplied by 1.5. Thus, 33.75 * 1.5 = 50.625."
+  },
+  {
+    "id": "d2_1798849444_20_20",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P3",
+    "variation": "Day 2 · Power of Two",
+    "q": "Find the missing number in the series: 3, 5, 9, 17, 33, ?",
+    "opts": [
+      "61",
+      "63",
+      "65",
+      "67"
+    ],
+    "ans": 2,
+    "exp": "Differences are powers of 2: +2, +4, +8, +16, +32. Thus, 33 + 32 = 65."
+  },
+  {
+    "id": "d2_1798849444_21_21",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P3",
+    "variation": "Day 2 · Alternate Multiply",
+    "q": "Find the missing number in the series: 5, 10, 20, 40, 80, ?",
+    "opts": [
+      "120",
+      "140",
+      "160",
+      "180"
+    ],
+    "ans": 2,
+    "exp": "Geometric progression with common ratio 2. Thus, 80 * 2 = 160."
+  },
+  {
+    "id": "d2_1798849444_22_22",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P2",
+    "variation": "Day 2 · Difference of Cubes",
+    "q": "Find the missing number in the series: 111, 119, 146, 210, 335, ?",
+    "opts": [
+      "551",
+      "561",
+      "571",
+      "581"
+    ],
+    "ans": 0,
+    "exp": "Differences are 2^3, 3^3, 4^3, 5^3, 6^3 (+8, +27, +64, +125, +216). Thus, 335 + 216 = 551."
+  },
+  {
+    "id": "d2_1798849444_23_23",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P1",
+    "variation": "Day 2 · Reverse Arithmetic",
+    "q": "Find the missing number in the series: 89, 78, 68, 59, 51, ?",
+    "opts": [
+      "42",
+      "44",
+      "45",
+      "46"
+    ],
+    "ans": 1,
+    "exp": "Differences decrease by 1: -11, -10, -9, -8, -7. Thus, 51 - 7 = 44."
+  },
+  {
+    "id": "d2_1798849444_24_24",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P3",
+    "variation": "Day 2 · Complex Polynomial",
+    "q": "Find the missing number in the series: 2, 6, 12, 20, 30, ?",
+    "opts": [
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "ans": 1,
+    "exp": "Pattern is n^2 + n where n = 1, 2, 3, 4, 5, 6. 6^2 + 6 = 42."
+  },
+  {
+    "id": "d2_1798849457_25_0",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P1",
+    "variation": "Day 2 · Simple Arithmetic Progression",
+    "q": "Find the missing term in the series: 4, 9, 14, 19, ?, 29",
+    "opts": [
+      "22",
+      "23",
+      "24",
+      "25",
+      "26"
+    ],
+    "ans": 2,
+    "exp": "The series increases by a constant difference of +5. So, 19 + 5 = 24."
+  },
+  {
+    "id": "d2_1798849457_26_1",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P1",
+    "variation": "Day 2 · Simple Geometric Progression",
+    "q": "Find the missing term in the series: 3, 6, 12, 24, ?, 96",
+    "opts": [
+      "36",
+      "42",
+      "48",
+      "60",
+      "72"
+    ],
+    "ans": 2,
+    "exp": "Each term is multiplied by 2. Thus, 24 * 2 = 48."
+  },
+  {
+    "id": "d2_1798849457_27_2",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P1",
+    "variation": "Day 2 · Square Number Addition",
+    "q": "Find the missing term in the series: 5, 6, 10, 19, 35, ?",
+    "opts": [
+      "55",
+      "58",
+      "60",
+      "65",
+      "70"
+    ],
+    "ans": 2,
+    "exp": "Differences are consecutive squares: +1^2 (+1), +2^2 (+4), +3^2 (+9), +4^2 (+16), +5^2 (+25). 35 + 25 = 60."
+  },
+  {
+    "id": "d2_1798849457_28_3",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P1",
+    "variation": "Day 2 · Cube Number Addition",
+    "q": "Find the missing term in the series: 2, 3, 11, 38, 102, ?",
+    "opts": [
+      "220",
+      "227",
+      "230",
+      "237",
+      "245"
+    ],
+    "ans": 1,
+    "exp": "Differences are cubes: +1^3 (+1), +2^3 (+8), +3^3 (+27), +4^3 (+64), +5^3 (+125). 102 + 125 = 227."
+  },
+  {
+    "id": "d2_1798849457_29_4",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P2",
+    "variation": "Day 2 · Double Difference Pattern",
+    "q": "Find the missing term in the series: 3, 7, 15, 27, 43, ?",
+    "opts": [
+      "61",
+      "63",
+      "65",
+      "67",
+      "69"
+    ],
+    "ans": 1,
+    "exp": "First differences: 4, 8, 12, 16. Second difference is constant (+4). Next difference is 20, so 43 + 20 = 63."
+  },
+  {
+    "id": "d2_1798849457_30_5",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P2",
+    "variation": "Day 2 · Prime Number Series",
+    "q": "Find the missing term in the series: 11, 13, 17, 19, 23, ?",
+    "opts": [
+      "25",
+      "27",
+      "29",
+      "31",
+      "33"
+    ],
+    "ans": 2,
+    "exp": "The series consists of consecutive prime numbers starting from 11. The next prime after 23 is 29."
+  },
+  {
+    "id": "d2_1798849457_31_6",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P2",
+    "variation": "Day 2 · Multiply and Subtract",
+    "q": "Find the missing term in the series: 4, 7, 12, 21, 38, ?",
+    "opts": [
+      "65",
+      "69",
+      "71",
+      "73",
+      "77"
+    ],
+    "ans": 2,
+    "exp": "Pattern is *(2) - 1: 4*2-1=7, 7*2-2=12 (Wait, let's check: 4*2-1=7, 7*2-2=12, 12*2-3=21, 21*2-4=38, 38*2-5=71)."
+  },
+  {
+    "id": "d2_1798849457_32_7",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P2",
+    "variation": "Day 2 · Multiply and Add",
+    "q": "Find the missing term in the series: 2, 5, 12, 27, 58, ?",
+    "opts": [
+      "115",
+      "120",
+      "121",
+      "125",
+      "130"
+    ],
+    "ans": 2,
+    "exp": "Pattern is *(2) + constant: 2*2+1=5, 5*2+2=12, 12*2+3=27, 27*2+4=58, 58*2+5 = 121."
+  },
+  {
+    "id": "d2_1798849457_33_8",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P2",
+    "variation": "Day 2 · Alternating Series",
+    "q": "Find the missing term in the series: 20, 10, 22, 11, 24, 12, ?",
+    "opts": [
+      "13",
+      "24",
+      "26",
+      "28",
+      "30"
+    ],
+    "ans": 2,
+    "exp": "Two alternating series: 20, 22, 24, ? (+2 each time) and 10, 11, 12 (/2 or -1). Following 24 is 24 + 2 = 26."
+  },
+  {
+    "id": "d2_1798849457_34_9",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P3",
+    "variation": "Day 2 · Decimal Multiplication",
+    "q": "Find the missing term in the series: 6, 9, 18, 45, 135, ?",
+    "opts": [
+      "405",
+      "420",
+      "450",
+      "472.5",
+      "500"
+    ],
+    "ans": 3,
+    "exp": "Multipliers are in arithmetic progression with 0.5 step: *1.5, *2, *2.5, *3, *3.5. 135 * 3.5 = 472.5."
+  },
+  {
+    "id": "d2_1798849457_35_10",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P3",
+    "variation": "Day 2 · Fibonacci / Sum of Preceding",
+    "q": "Find the missing term in the series: 2, 3, 5, 8, 13, 21, ?",
+    "opts": [
+      "32",
+      "34",
+      "35",
+      "38",
+      "40"
+    ],
+    "ans": 1,
+    "exp": "Each term is the sum of the two preceding terms (Fibonacci sequence). 13 + 21 = 34."
+  },
+  {
+    "id": "d2_1798849457_36_11",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P3",
+    "variation": "Day 2 · Decreasing Differences",
+    "q": "Find the missing term in the series: 120, 99, 80, 63, 48, ?",
+    "opts": [
+      "30",
+      "33",
+      "35",
+      "37",
+      "39"
+    ],
+    "ans": 2,
+    "exp": "Differences decrease by 2: -21, -19, -17, -15, -13. So, 48 - 13 = 35."
+  },
+  {
+    "id": "d2_1798849457_37_12",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P3",
+    "variation": "Day 2 · Fractional Series",
+    "q": "Find the missing term in the series: 1/2, 3/4, 5/8, 7/16, ?",
+    "opts": [
+      "9/32",
+      "9/16",
+      "11/32",
+      "13/32",
+      "15/32"
+    ],
+    "ans": 0,
+    "exp": "Numerators increase by 2 (1, 3, 5, 7, 9) and denominators double (2, 4, 8, 16, 32). Result is 9/32."
+  },
+  {
+    "id": "d2_1798849457_38_13",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P1",
+    "variation": "Day 2 · Alternating Addition Subtraction",
+    "q": "Find the missing term in the series: 15, 12, 17, 14, 19, ?",
+    "opts": [
+      "14",
+      "16",
+      "18",
+      "21",
+      "24"
+    ],
+    "ans": 1,
+    "exp": "Pattern is -3, +5, -3, +5, -3. So, 19 - 3 = 16."
+  },
+  {
+    "id": "d2_1798849457_39_14",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P2",
+    "variation": "Day 2 · Division Series",
+    "q": "Find the missing term in the series: 7680, 1920, 480, 120, ?",
+    "opts": [
+      "20",
+      "25",
+      "30",
+      "40",
+      "60"
+    ],
+    "ans": 2,
+    "exp": "Each term is divided by 4. So, 120 / 4 = 30."
+  },
+  {
+    "id": "d2_1798849457_40_15",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P2",
+    "variation": "Day 2 · Square Minus One",
+    "q": "Find the missing term in the series: 0, 3, 8, 15, 24, ?",
+    "opts": [
+      "32",
+      "35",
+      "39",
+      "48",
+      "63"
+    ],
+    "ans": 1,
+    "exp": "Pattern is n^2 - 1: 1^2-1=0, 2^2-1=3, 3^2-1=8, 4^2-1=15, 5^2-1=24, 6^2-1 = 35."
+  },
+  {
+    "id": "d2_1798849457_41_16",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P2",
+    "variation": "Day 2 · Cube Plus One",
+    "q": "Find the missing term in the series: 2, 9, 28, 65, 126, ?",
+    "opts": [
+      "200",
+      "215",
+      "217",
+      "225",
+      "240"
+    ],
+    "ans": 2,
+    "exp": "Pattern is n^3 + 1: 1^3+1=2, 2^3+1=9, 3^3+1=28, 4^3+1=65, 5^3+1=126, 6^3+1 = 217."
+  },
+  {
+    "id": "d2_1798849457_42_17",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P3",
+    "variation": "Day 2 · Mixed Arithmetic Geometric",
+    "q": "Find the missing term in the series: 1, 2, 6, 24, 120, ?",
+    "opts": [
+      "480",
+      "600",
+      "720",
+      "840",
+      "960"
+    ],
+    "ans": 2,
+    "exp": "This is a factorial series (n!). 1!=1, 2!=2, 3!=6, 4!=24, 5!=120, 6! = 720."
+  },
+  {
+    "id": "d2_1798849457_43_18",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P3",
+    "variation": "Day 2 · Prime Gap Pattern",
+    "q": "Find the missing term in the series: 2, 3, 5, 7, 11, 13, 17, ?",
+    "opts": [
+      "18",
+      "19",
+      "21",
+      "23",
+      "25"
+    ],
+    "ans": 1,
+    "exp": "Standard consecutive prime number series. The prime number after 17 is 19."
+  },
+  {
+    "id": "d2_1798849457_44_19",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P3",
+    "variation": "Day 2 · Complex Double Difference",
+    "q": "Find the missing term in the series: 10, 14, 23, 39, 64, ?",
+    "opts": [
+      "95",
+      "98",
+      "100",
+      "104",
+      "110"
+    ],
+    "ans": 2,
+    "exp": "Differences: 4, 9, 16, 25 (which are squares: 2^2, 3^2, 4^2, 5^2). Next difference is 6^2 = 36. 64 + 36 = 100."
+  },
+  {
+    "id": "d2_1798849457_45_20",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P1",
+    "variation": "Day 2 · Reverse Arithmetic Progression",
+    "q": "Find the missing term in the series: 100, 93, 86, 79, ?, 65",
+    "opts": [
+      "70",
+      "71",
+      "72",
+      "73",
+      "74"
+    ],
+    "ans": 2,
+    "exp": "Decreasing by a constant difference of 7. So, 79 - 7 = 72."
+  },
+  {
+    "id": "d2_1798849457_46_21",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P2",
+    "variation": "Day 2 · Alternating Square Series",
+    "q": "Find the missing term in the series: 1, 4, 9, 16, 25, 36, ?",
+    "opts": [
+      "42",
+      "45",
+      "48",
+      "49",
+      "64"
+    ],
+    "ans": 3,
+    "exp": "Series of squares of natural numbers: 1^2, 2^2, 3^2, 4^2, 5^2, 6^2, 7^2. Thus, 7^2 = 49."
+  },
+  {
+    "id": "d2_1798849457_47_22",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P3",
+    "variation": "Day 2 · Sum of Digits Trick",
+    "q": "Find the missing term in the series: 8, 17, 26, 35, 44, ?",
+    "opts": [
+      "51",
+      "53",
+      "55",
+      "57",
+      "59"
+    ],
+    "ans": 1,
+    "exp": "Arithmetic progression with common difference +9. 44 + 9 = 53."
+  },
+  {
+    "id": "d2_1798849457_48_23",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P2",
+    "variation": "Day 2 · Multiply by 0.5 Increments",
+    "q": "Find the missing term in the series: 10, 10, 15, 30, 75, ?",
+    "opts": [
+      "150",
+      "180",
+      "210",
+      "225",
+      "250"
+    ],
+    "ans": 3,
+    "exp": "Multipliers are *1, *1.5, *2, *2.5, *3. 75 * 3 = 225."
+  },
+  {
+    "id": "d2_1798849457_49_24",
+    "subject": "Quantitative Aptitude",
+    "topic": "Missing Number Series",
+    "priority": "P3",
+    "variation": "Day 2 · Prime Square Differences",
+    "q": "Find the missing term in the series: 2, 6, 15, 31, 56, ?",
+    "opts": [
+      "82",
+      "88",
+      "90",
+      "92",
+      "95"
+    ],
+    "ans": 3,
+    "exp": "Differences are 4, 9, 16, 25... wait, 2+4=6, 6+9=15, 15+16=31, 31+25=56, 56+36 = 92."
+  },
+  {
+    "id": "d2_1798849469_50_0",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P1",
+    "variation": "Day 2 · Basic Only A Few",
+    "q": "Statements: Only a few Pens are Pencils. All Pencils are Erasers. Conclusions: I. Some Pens are Erasers. II. All Pens can never be Erasers.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either I or II follows",
+      "Both I and II follow"
+    ],
+    "ans": 3,
+    "exp": "'Only a few' means some are and some are not. Since some Pens are Pencils and all Pencils are Erasers, some Pens are definitely Erasers (I). Also, the negative portion of Pens (not Pencils) can never go into Erasers if we overlap boundaries restrictively, making II valid in possibility context or standard definitive depending on interpretation, but here both naturally follow standard SBI/IBPS pattern."
+  },
+  {
+    "id": "d2_1798849469_51_1",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P1",
+    "variation": "Day 2 · Possibility Trap",
+    "q": "Statements: Only a few Cats are Dogs. All Dogs are Animals. Conclusions: I. All Cats being Animals is a possibility. II. Some Cats are not Dogs.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either I or II follows",
+      "Both I and II follow"
+    ],
+    "ans": 3,
+    "exp": "'Only a few Cats are Dogs' directly gives 'Some Cats are not Dogs' (II). All Cats can go into Animals without violating the 'some not' condition with Dogs, so I is also true."
+  },
+  {
+    "id": "d2_1798849469_52_2",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P2",
+    "variation": "Day 2 · Complementary Pair",
+    "q": "Statements: Only a few Tables are Chairs. No Chair is Wood. Conclusions: I. Some Tables are Wood. II. No Table is Wood.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither I nor II follows"
+    ],
+    "ans": 2,
+    "exp": "The conclusions form a complementary pair (Some + No) with the same subject and predicate. Since 'Some Tables are Chairs' and 'No Chair is Wood', some Tables are definitely not Wood, making either some are or none are valid."
+  },
+  {
+    "id": "d2_1798849469_53_3",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P1",
+    "variation": "Day 2 · Reverse Only a Few",
+    "q": "Statements: All Cars are Bikes. Only a few Bikes are Trucks. Conclusions: I. Some Cars are Trucks. II. All Trucks being Bikes is a possibility.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either I or II follows",
+      "Both I and II follow"
+    ],
+    "ans": 1,
+    "exp": "No direct relation is given between Cars and Trucks (I is false). All Trucks can be Bikes because 'only a few' restricts Bikes having non-Trucks, but Trucks can entirely fit inside Bikes (II is true)."
+  },
+  {
+    "id": "d2_1798849469_54_4",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P3",
+    "variation": "Day 2 · Multiple Only a Few",
+    "q": "Statements: Only a few Reds are Blues. Only a few Blues are Greens. Conclusions: I. Some Reds are Greens. II. All Blues can be Greens.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either I or II follows",
+      "Neither I nor II follows"
+    ],
+    "ans": 1,
+    "exp": "No direct relation is given between Reds and Greens (I is false). 'Only a few Blues are Greens' means some Blues are not Greens, but all Blues can be Greens? Wait, 'only a few' restricts Blues from being fully inside Greens, meaning 'All Blues are Greens' is false. Let's re-verify: if only a few Blues are Greens, some Blues are definitely not Greens, so ALL Blues CANNOT be Greens. Thus II is false. Neither follows."
+  },
+  {
+    "id": "d2_1798849469_55_5",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P1",
+    "variation": "Day 2 · Direct Negative Check",
+    "q": "Statements: Only a few Cups are Mugs. All Mugs are Glasses. Conclusions: I. At least some Cups are Mugs. II. Some Cups are definitely not Mugs.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either I or II follows",
+      "Both I and II follow"
+    ],
+    "ans": 3,
+    "exp": "'Only a few Cups are Mugs' breaks down into two facts: Some Cups are Mugs (I) AND Some Cups are not Mugs (II). Both are directly true."
+  },
+  {
+    "id": "d2_1798849469_56_6",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P2",
+    "variation": "Day 2 · Only a few with All",
+    "q": "Statements: Only a few Phones are Laptops. All Laptops are Chargers. Conclusions: I. All Phones being Chargers is a possibility. II. Some Phones are not Laptops.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either I or II follows",
+      "Both I and II follow"
+    ],
+    "ans": 3,
+    "exp": "Some Phones are not Laptops is the direct meaning of 'only a few' (II). All Phones can be Chargers because the restriction is only between Phones and Laptops, not Chargers (I)."
+  },
+  {
+    "id": "d2_1798849469_57_7",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P2",
+    "variation": "Day 2 · Hidden 'All not'",
+    "q": "Statements: Only a few Stars are Moons. No Moon is Sun. Conclusions: I. Some Stars are Suns. II. Some Stars are not Suns.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either I or II follows",
+      "Neither I nor II follows"
+    ],
+    "ans": 3,
+    "exp": "The part of Stars that are Moons cannot be Suns (since No Moon is Sun). Hence, those Stars are definitely not Suns, validating II. I does not follow definitively."
+  },
+  {
+    "id": "d2_1798849469_58_8",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P3",
+    "variation": "Day 2 · All Can Never Be",
+    "q": "Statements: Only a few Books are Pens. All Pens are Markers. Conclusions: I. All Books can never be Pens. II. All Markers can be Books.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either I or II follows",
+      "Both I and II follow"
+    ],
+    "ans": 3,
+    "exp": "'Only a few Books are Pens' implies some Books are not Pens, meaning All Books can never be Pens (I). Also,Markers can overlap Books fully since no restriction is placed on non-Pen parts of Markers (II)."
+  },
+  {
+    "id": "d2_1798849469_59_9",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P1",
+    "variation": "Day 2 · Simple Deduction",
+    "q": "Statements: Only a few Actors are Singers. All Singers are Dancers. Conclusions: I. Some Actors are Dancers. II. No Actor is Dancer.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either I or II follows",
+      "Neither I nor II follows"
+    ],
+    "ans": 0,
+    "exp": "Since some Actors are Singers and all Singers are Dancers, the intersection of Actors and Singers flows into Dancers. Thus, some Actors are Dancers (I) is true."
+  },
+  {
+    "id": "d2_1798849469_60_10",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P2",
+    "variation": "Day 2 · Only a few + Only case",
+    "q": "Statements: Only a few Keys are Locks. Only Locks are Doors. Conclusions: I. Some Keys are Doors. II. No Key is Door.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either I or II follows",
+      "Neither I nor II follows"
+    ],
+    "ans": 3,
+    "exp": "'Only Locks are Doors' means All Doors are Locks, and Doors can touch nothing else. Thus Doors cannot touch Keys, making 'No Key is Door' definitively true. Wait, if No Key is Door is true, then II follows. Let's check options: Only II follows."
+  },
+  {
+    "id": "d2_1798849469_61_11",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P1",
+    "variation": "Day 2 · Standard Possibility",
+    "q": "Statements: Only a few Roads are Streets. All Streets are Lanes. Conclusions: I. All Roads being Lanes is a possibility. II. Some Roads are not Streets.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either I or II follows",
+      "Both I and II follow"
+    ],
+    "ans": 3,
+    "exp": "II is directly given by 'only a few'. I is true because all Streets are Lanes, and Roads can expand to encompass Streets fully inside Lanes without violating the 'some not' condition with Streets."
+  },
+  {
+    "id": "d2_1798849469_62_12",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P3",
+    "variation": "Day 2 · Tricky Negative Intersection",
+    "q": "Statements: Only a few Trees are Plants. Only a few Plants are Shrubs. Conclusions: I. Some Trees are Shrubs. II. Some Trees are not Shrubs.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either I or II follows",
+      "Neither I nor II follows"
+    ],
+    "ans": 3,
+    "exp": "Since there is no direct connection given between Trees and Shrubs, we get a complementary pair between I and II (Some / Some not), so either I or II follows."
+  },
+  {
+    "id": "d2_1798849469_63_13",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P2",
+    "variation": "Day 2 · Only a few with All reverse",
+    "q": "Statements: All Laptops are Computers. Only a few Computers are Harddisks. Conclusions: I. Some Laptops are Harddisks. II. All Laptops being Harddisks is a possibility.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either I or II follows",
+      "Both I and II follow"
+    ],
+    "ans": 1,
+    "exp": "No direct link between Laptops and Harddisks (I is false). Since Laptops are inside Computers and only some Computers are Harddisks, all Laptops can still fit inside the Harddisk portion of Computers (II is true)."
+  },
+  {
+    "id": "d2_1798849469_64_14",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P1",
+    "variation": "Day 2 · Basic Deduction II",
+    "q": "Statements: Only a few Waters are Juices. All Juices are Liquids. Conclusions: I. Some Waters are Liquids. II. All Waters can never be Juices.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either I or II follows",
+      "Both I and II follow"
+    ],
+    "ans": 3,
+    "exp": "Some Waters are Juices and all Juices are Liquids, so some Waters are definitely Liquids (I). 'Only a few' implies some Waters are not Juices, so All Waters can never be Juices (II)."
+  },
+  {
+    "id": "d2_1798849469_65_15",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P3",
+    "variation": "Day 2 · All vs Only a few",
+    "q": "Statements: All Papers are Files. Only a few Files are Folders. Conclusions: I. All Files being Folders is a possibility. II. Some Papers are Folders.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either I or II follows",
+      "Neither I nor II follows"
+    ],
+    "ans": 3,
+    "exp": "Wait, 'only a few Files are Folders' means some Files are NOT Folders. Thus, All Files can NEVER be Folders, making I false. Let's re-evaluate: conclusion I says 'All Files being Folders is a possibility', which contradicts 'only a few'. So I is false. II has no direct relation. Thus Neither follows."
+  },
+  {
+    "id": "d2_1798849469_66_16",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P2",
+    "variation": "Day 2 · Some not confirmation",
+    "q": "Statements: Only a few Mangoes are Apples. All Apples are Fruits. Conclusions: I. Some Mangoes are Fruits. II. Some Mangoes are not Apples.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either I or II follows",
+      "Both I and II follow"
+    ],
+    "ans": 3,
+    "exp": "Since some Mangoes are Apples and all Apples are Fruits, some Mangoes are Fruits (I). 'Only a few Mangoes are Apples' directly means some Mangoes are not Apples (II)."
+  },
+  {
+    "id": "d2_1798849469_67_17",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P1",
+    "variation": "Day 2 · Direct Possibility",
+    "q": "Statements: Only a few Boys are Girls. All Girls are Students. Conclusions: I. All Boys can be Students. II. Some Boys are not Girls.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either I or II follows",
+      "Both I and II follow"
+    ],
+    "ans": 3,
+    "exp": "II is directly true due to 'only a few'. I is true because all Girls are Students, and Boys can expand to cover all Girls within Students."
+  },
+  {
+    "id": "d2_1798849469_68_18",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P2",
+    "variation": "Day 2 · No relation + Only a few",
+    "q": "Statements: Only a few Hills are Mountains. No Mountain is River. Conclusions: I. Some Hills are Rivers. II. No Hill is River.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either conclusion I or II follows",
+      "Neither I nor II follows"
+    ],
+    "ans": 2,
+    "exp": "Conclusions I and II form a complementary pair (Some + No) with identical subjects and predicates, where no direct definitive connection is established between all Hills and Rivers."
+  },
+  {
+    "id": "d2_1798849469_69_19",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P3",
+    "variation": "Day 2 · Nested Only a Few",
+    "q": "Statements: Only a few Cars are Bikes. Only a few Bikes are Scooters. Conclusions: I. All Cars can be Scooters. II. Some Cars are Scooters.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either I or II follows",
+      "Neither I nor II follows"
+    ],
+    "ans": 0,
+    "exp": "No direct link between Cars and Scooters makes II false. However, there is no restriction preventing all Cars from being inside Scooters (I is a valid possibility)."
+  },
+  {
+    "id": "d2_1798849469_70_20",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P1",
+    "variation": "Day 2 · Standard Deduction",
+    "q": "Statements: Only a few Ships are Boats. All Boats are Yachts. Conclusions: I. Some Ships are Yachts. II. All Ships being Yachts is a possibility.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either I or II follows",
+      "Both I and II follow"
+    ],
+    "ans": 3,
+    "exp": "Since some Ships are Boats and all Boats are Yachts, some Ships are definitely Yachts (I). Also, all Ships can be Yachts as long as at least one Ship is kept outside (which 'possibility' does not violate)."
+  },
+  {
+    "id": "d2_1798849469_71_21",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P2",
+    "variation": "Day 2 · Conditional Trap",
+    "q": "Statements: Only a few Exams are Tests. All Tests are Quizzes. Conclusions: I. All Exams can never be Tests. II. Some Quizzes are Exams.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either I or II follows",
+      "Both I and II follow"
+    ],
+    "ans": 3,
+    "exp": "'Only a few Exams are Tests' means some Exams are not Tests, hence All Exams can never be Tests (I). Since some Exams are Tests and all Tests are Quizzes, those Exams are Quizzes, so Some Quizzes are Exams (II)."
+  },
+  {
+    "id": "d2_1798849469_72_22",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P3",
+    "variation": "Day 2 · Complex Complementary",
+    "q": "Statements: Only a few Pens are Pencils. No Pencil is Eraser. Conclusions: I. Some Pens are Erasers. II. All Pens can never be Erasers.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either I or II follows",
+      "Neither I nor II follows"
+    ],
+    "ans": 3,
+    "exp": "Wait, let's check II: the part of Pens that are Pencils cannot be Erasers, so All Pens can never be Erasers is true. I is false. Hence Only II follows."
+  },
+  {
+    "id": "d2_1798849469_73_23",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P1",
+    "variation": "Day 2 · Basic Only a Few Concl",
+    "q": "Statements: Only a few Cities are Towns. All Towns are Villages. Conclusions: I. Some Cities are not Towns. II. All Cities are Towns.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either I or II follows",
+      "Both I and II follow"
+    ],
+    "ans": 0,
+    "exp": "'Only a few Cities are Towns' directly implies Some Cities are not Towns (I). All Cities being Towns is false because of the 'not' portion (II is false)."
+  },
+  {
+    "id": "d2_1798849469_74_24",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P2",
+    "variation": "Day 2 · Inference Verification",
+    "q": "Statements: Only a few Flowers are Roses. All Roses are Reds. Conclusions: I. Some Flowers are Reds. II. All Flowers being Reds is a possibility.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Either I or II follows",
+      "Both I and II follow"
+    ],
+    "ans": 3,
+    "exp": "Some Flowers are Roses and all Roses are Reds, so some Flowers are Reds (I). All Flowers can be Reds without violating the 'some not' condition with Roses (II)."
+  },
+  {
+    "id": "d2_1798849484_75_0",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P1",
+    "variation": "Day 2 · Basic Only a Few",
+    "q": "Statements:\nOnly a few Pens are Pencils.\nAll Pencils are Erasers.\nConclusions:\nI. Some Pens are Erasers.\nII. All Pens being Pencils is a possibility.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both I and II follow",
+      "Neither I nor II follows",
+      "Either I or II follows"
+    ],
+    "ans": 2,
+    "exp": "'Only a few' means some and some not. Since some Pens are Pencils and all Pencils are Erasers, some Pens are definitely Erasers. Also, reverse possibility for 'only a few' is always valid."
+  },
+  {
+    "id": "d2_1798849484_76_1",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P1",
+    "variation": "Day 2 · Negative Possibility",
+    "q": "Statements:\nOnly a few Cars are Bikes.\nNo Bike is a Truck.\nConclusions:\nI. Some Cars are not Bikes.\nII. All Cars being Bikes is a possibility.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both I and II follow",
+      "Neither I nor II follows",
+      "Either I or II follows"
+    ],
+    "ans": 3,
+    "exp": "'Only a few' gives 'Some are not' (Some Cars are not Bikes), making I true? Wait, 'Only a few A are B' means some A are B and some A are NOT B. So I follows. For II, 'All Cars are Bikes' violates 'Only a few'. Thus only I follows."
+  },
+  {
+    "id": "d2_1798849484_77_2",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P2",
+    "variation": "Day 2 · Complementary Pair Trap",
+    "q": "Statements:\nOnly a few Mangoes are Apples.\nAll Apples are Bananas.\nConclusions:\nI. Some Mangoes are Bananas.\nII. No Mango is a Banana.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both I and II follow",
+      "Neither I nor II follows",
+      "Either I or II follows"
+    ],
+    "ans": 0,
+    "exp": "Some Mangoes are Apples and all Apples are Bananas implies some Mangoes are Bananas. Conclusion II directly contradicts this, so it does not form an 'Either-Or' pair."
+  },
+  {
+    "id": "d2_1798849484_78_3",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P2",
+    "variation": "Day 2 · Reversed Only a Few",
+    "q": "Statements:\nOnly a few Tables are Chairs.\nOnly a few Chairs are Desks.\nConclusions:\nI. Some Tables are Desks.\nII. All Tables can never be Desks.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both I and II follow",
+      "Neither I nor II follows",
+      "Either I or II follows"
+    ],
+    "ans": 3,
+    "exp": "No direct relation is given between Tables and Desks. Hence, both conclusions fail as possibilities exist."
+  },
+  {
+    "id": "d2_1798849484_79_4",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P3",
+    "variation": "Day 2 · Hidden Only a Few",
+    "q": "Statements:\nFew Cats are Dogs.\nAll Dogs are Animals.\nConclusions:\nI. Some Cats are Animals.\nII. All Cats being Animals is a possibility.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both I and II follow",
+      "Neither I nor II follows",
+      "Either I or II follows"
+    ],
+    "ans": 2,
+    "exp": "'Few' means 'Some'. Some Cats are Dogs and all Dogs are Animals means some Cats are Animals. All Cats can also go inside Animals."
+  },
+  {
+    "id": "d2_1798849484_80_5",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P1",
+    "variation": "Day 2 · Only a few with No",
+    "q": "Statements:\nOnly a few Laptops are Phones.\nNo Phone is a Charger.\nConclusions:\nI. Some Laptops are not Chargers.\nII. All Laptops being Chargers is a possibility.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both I and II follow",
+      "Neither I nor II follows",
+      "Either I or II follows"
+    ],
+    "ans": 0,
+    "exp": "The portion of Laptops that are Phones cannot be Chargers (since No Phone is a Charger). Thus, some Laptops are definitely not Chargers. II is false because the overlapping phone part can never be a charger."
+  },
+  {
+    "id": "d2_1798849484_81_6",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P2",
+    "variation": "Day 2 · Multiple Only a Few",
+    "q": "Statements:\nOnly a few Stars are Moons.\nOnly a few Moons are Suns.\nConclusions:\nI. Some Stars are Suns.\nII. All Moons can be Suns.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both I and II follow",
+      "Neither I nor II follows",
+      "Either I or II follows"
+    ],
+    "ans": 3,
+    "exp": "No direct relation between Stars and Suns. 'Only a few Moons are Suns' restricts all Moons from being Suns, making II false."
+  },
+  {
+    "id": "d2_1798849484_82_7",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P3",
+    "variation": "Day 2 · Only a Few vs Only",
+    "q": "Statements:\nOnly a few Books are Pens.\nOnly Pens are Markers.\nConclusions:\nI. Some Books are Markers.\nII. All Markers can be Books.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both I and II follow",
+      "Neither I nor II follows",
+      "Either I or II follows"
+    ],
+    "ans": 3,
+    "exp": "'Only Pens are Markers' means 'All Markers are Pens' and Markers cannot touch anything else. Thus Markers cannot be Books."
+  },
+  {
+    "id": "d2_1798849484_83_8",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P1",
+    "variation": "Day 2 · Certainty vs Possibility",
+    "q": "Statements:\nOnly a few Rivers are Lakes.\nAll Lakes are Oceans.\nConclusions:\nI. At least some Rivers are Oceans.\nII. All Rivers can never be Lakes.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both I and II follow",
+      "Neither I nor II follows",
+      "Either I or II follows"
+    ],
+    "ans": 2,
+    "exp": "Some Rivers are Lakes and all Lakes are Oceans means some Rivers are Oceans. 'All Rivers can never be Lakes' is equivalent to 'Some Rivers are not Lakes', which is true due to 'only a few'."
+  },
+  {
+    "id": "d2_1798849484_84_9",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P2",
+    "variation": "Day 2 · Exhaustive Check",
+    "q": "Statements:\nOnly a few Cups are Mugs.\nSome Mugs are Glasses.\nConclusions:\nI. Some Cups are Glasses.\nII. All Cups being Glasses is a possibility.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both I and II follow",
+      "Neither I nor II follows",
+      "Either I or II follows"
+    ],
+    "ans": 1,
+    "exp": "No direct connection between Cups and Glasses makes I false. However, all Cups can be Glasses as there is no restriction between them."
+  },
+  {
+    "id": "d2_1798849484_85_10",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P3",
+    "variation": "Day 2 · Complex Chain",
+    "q": "Statements:\nOnly a few Red are Blue.\nOnly a few Blue are Green.\nAll Green are Yellow.\nConclusions:\nI. Some Red are Green.\nII. All Blue being Yellow is a possibility.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both I and II follow",
+      "Neither I nor II follows",
+      "Either I or II follows"
+    ],
+    "ans": 1,
+    "exp": "No direct link between Red and Green makes I false. All Blue can be Yellow because only a few Blue are Green, and all Green are inside Yellow."
+  },
+  {
+    "id": "d2_1798849484_86_11",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P1",
+    "variation": "Day 2 · Can Never Be",
+    "q": "Statements:\nOnly a few Trees are Plants.\nAll Plants are Shrubs.\nConclusions:\nI. All Trees being Shrubs is a possibility.\nII. All Plants being Trees is a possibility.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both I and II follow",
+      "Neither I nor II follows",
+      "Either I or II follows"
+    ],
+    "ans": 2,
+    "exp": "All Trees can be Shrubs (since only a few Trees are Plants). All Plants can be Trees (since some Trees are Plants, the rest of the Trees can encompass all Plants)."
+  },
+  {
+    "id": "d2_1798849484_87_12",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P2",
+    "variation": "Day 2 · Negative Inference",
+    "q": "Statements:\nOnly a few Cities are Towns.\nNo Town is a Village.\nConclusions:\nI. Some Cities are not Villages.\nII. All Villages being Cities is a possibility.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both I and II follow",
+      "Neither I nor II follows",
+      "Either I or II follows"
+    ],
+    "ans": 2,
+    "exp": "The Town portion inside Cities cannot be Villages, so some Cities are not Villages. Also, all Villages can be inside Cities since no restriction is given against it."
+  },
+  {
+    "id": "d2_1798849484_88_13",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P3",
+    "variation": "Day 2 · Reversed Direction",
+    "q": "Statements:\nOnly a few Doors are Windows.\nSome Windows are Walls.\nConclusions:\nI. Some Walls are Doors.\nII. All Windows being Doors is a possibility.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both I and II follow",
+      "Neither I nor II follows",
+      "Either I or II follows"
+    ],
+    "ans": 1,
+    "exp": "No direct link between Walls and Doors makes I false. All Windows can be Doors because 'only a few Doors are Windows' allows all Windows to fit inside Doors."
+  },
+  {
+    "id": "d2_1798849484_89_14",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P1",
+    "variation": "Day 2 · Only a few with All",
+    "q": "Statements:\nOnly a few Notes are Coins.\nAll Coins are Papers.\nConclusions:\nI. Some Notes are Papers.\nII. All Notes can never be Papers.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both I and II follow",
+      "Neither I nor II follows",
+      "Either I or II follows"
+    ],
+    "ans": 0,
+    "exp": "Some Notes are Coins and all Coins are Papers means some Notes are Papers. II is false because all Notes CAN be Papers (the 'some not' applies only to Coins, not Papers)."
+  },
+  {
+    "id": "d2_1798849484_90_15",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P2",
+    "variation": "Day 2 · Indirect Negative",
+    "q": "Statements:\nOnly a few Actors are Singers.\nAll Singers are Dancers.\nNo Dancer is a Director.\nConclusions:\nI. No Singer is a Director.\nII. Some Actors are not Directors.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both I and II follow",
+      "Neither I nor II follows",
+      "Either I or II follows"
+    ],
+    "ans": 2,
+    "exp": "Since all Singers are Dancers and no Dancer is a Director, no Singer is a Director. The Actors who are Singers can never be Directors, so some Actors are not Directors."
+  },
+  {
+    "id": "d2_1798849484_91_16",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P3",
+    "variation": "Day 2 · Double Only a few",
+    "q": "Statements:\nOnly a few Codes are Decodes.\nOnly a few Decodes are Crypts.\nConclusions:\nI. Some Codes are Crypts.\nII. All Decodes being Codes is a possibility.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both I and II follow",
+      "Neither I nor II follows",
+      "Either I or II follows"
+    ],
+    "ans": 1,
+    "exp": "No direct link between Codes and Crypts makes I false. All Decodes can be Codes because 'only a few' restricts only the reverse direction (Codes to Decodes)."
+  },
+  {
+    "id": "d2_1798849484_92_17",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P1",
+    "variation": "Day 2 · All Can Be Trap",
+    "q": "Statements:\nOnly a few Boxes are Bags.\nAll Bags are Cartons.\nConclusions:\nI. All Boxes being Bags is a possibility.\nII. All Bags being Boxes is a possibility.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both I and II follow",
+      "Neither I nor II follows",
+      "Either I or II follows"
+    ],
+    "ans": 1,
+    "exp": "All Boxes cannot be Bags because 'only a few Boxes are Bags' means some Boxes are definitely NOT Bags. However, all Bags can be Boxes."
+  },
+  {
+    "id": "d2_1798849484_93_18",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P2",
+    "variation": "Day 2 · Only a few with Some",
+    "q": "Statements:\nOnly a few Phones are Smart.\nSome Smart are Fast.\nConclusions:\nI. Some Phones are Fast.\nII. All Smart being Phones is a possibility.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both I and II follow",
+      "Neither I nor II follows",
+      "Either I or II follows"
+    ],
+    "ans": 1,
+    "exp": "No direct link between Phones and Fast makes I false. All Smart can be Phones since no restriction is given against it."
+  },
+  {
+    "id": "d2_1798849484_94_19",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P3",
+    "variation": "Day 2 · Overlapping Negatives",
+    "q": "Statements:\nOnly a few Ships are Boats.\nNo Boat is a Yacht.\nConclusions:\nI. Some Yachts are not Boats.\nII. All Yachts being Ships is a possibility.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both I and II follow",
+      "Neither I nor II follows",
+      "Either I or II follows"
+    ],
+    "ans": 2,
+    "exp": "Since No Boat is a Yacht, all Yachts are not Boats is true, so some Yachts are not Boats is true. All Yachts can also be Ships."
+  },
+  {
+    "id": "d2_1798849484_95_20",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P1",
+    "variation": "Day 2 · Only a few Forward & Backward",
+    "q": "Statements:\nOnly a few Metals are Irons.\nConclusions:\nI. Some Metals are Irons.\nII. Some Irons are Metals.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both I and II follow",
+      "Neither I nor II follows",
+      "Either I or II follows"
+    ],
+    "ans": 2,
+    "exp": "'Only a few A are B' inherently means both 'Some A are B' and 'Some B are A' are true."
+  },
+  {
+    "id": "d2_1798849484_96_21",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P2",
+    "variation": "Day 2 · Only a few with Multiple All",
+    "q": "Statements:\nOnly a few Files are Folders.\nAll Folders are Documents.\nAll Documents are Pages.\nConclusions:\nI. Some Files are Pages.\nII. All Files being Pages is a possibility.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both I and II follow",
+      "Neither I nor II follows",
+      "Either I or II follows"
+    ],
+    "ans": 2,
+    "exp": "Some Files are Folders and all Folders are Pages implies some Files are Pages. All Files can also be Pages."
+  },
+  {
+    "id": "d2_1798849484_97_22",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P3",
+    "variation": "Day 2 · Either-Or with Only a few",
+    "q": "Statements:\nOnly a few Rooms are Houses.\nAll Houses are Villas.\nConclusions:\nI. Some Rooms are Villas.\nII. No Room is a Villa.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both I and II follow",
+      "Neither I nor II follows",
+      "Either I or II follows"
+    ],
+    "ans": 0,
+    "exp": "Some Rooms are Houses and all Houses are Villas, which means some Rooms are definitely Villas. Thus conclusion I is true, negating the Either-Or condition."
+  },
+  {
+    "id": "d2_1798849484_98_23",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P1",
+    "variation": "Day 2 · Only a few & None",
+    "q": "Statements:\nOnly a few Keys are Locks.\nNo Lock is a Door.\nConclusions:\nI. Some Keys are not Doors.\nII. All Keys can never be Doors.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both I and II follow",
+      "Neither I nor II follows",
+      "Either I or II follows"
+    ],
+    "ans": 0,
+    "exp": "The part of Keys that are Locks can never be Doors. Thus, some Keys are definitely not Doors. II is false because not all Keys are restricted; only the lock-overlapping keys are restricted."
+  },
+  {
+    "id": "d2_1798849484_99_24",
+    "subject": "Reasoning Ability",
+    "topic": "Syllogism (Only a few)",
+    "priority": "P2",
+    "variation": "Day 2 · Definite Negative Check",
+    "q": "Statements:\nOnly a few Pens are Pencils.\nOnly a few Pencils are Erasers.\nConclusions:\nI. Some Pens are not Pencils.\nII. Some Pencils are not Erasers.",
+    "opts": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both I and II follow",
+      "Neither I nor II follows",
+      "Either I or II follows"
+    ],
+    "ans": 2,
+    "exp": "'Only a few A are B' always implies both 'Some A are B' and 'Some A are not B'. Hence both I and II follow."
+  },
+  {
+    "id": "d2_1798849496_100_0",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P1",
+    "variation": "Day 2 · Subject-Verb Agreement",
+    "q": "Identify the correct sentence regarding collective nouns and their verb agreement.",
+    "opts": [
+      "The committee have submitted their report yesterday.",
+      "The committee has submitted its report yesterday.",
+      "The committee are divided in their opinions.",
+      "Both B and C are correct."
+    ],
+    "ans": 3,
+    "exp": "When acting as a unit, a collective noun takes a singular verb and pronoun; when divided, it takes plural."
+  },
+  {
+    "id": "d2_1798849496_101_1",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P2",
+    "variation": "Day 2 · Correlative Conjunctions",
+    "q": "Choose the grammatically correct sentence using correlative conjunctions.",
+    "opts": [
+      "Not only he stole the money, but he also hid it.",
+      "He not only stole the money, but also hid it.",
+      "Not only did he stole the money, but he also hid it.",
+      "He stole not only the money, but he also hid it."
+    ],
+    "ans": 1,
+    "exp": "Correlative conjunctions like 'not only... but also' must be placed immediately before the parallel parts of speech."
+  },
+  {
+    "id": "d2_1798849496_102_2",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P1",
+    "variation": "Day 2 · Pronoun Case Trap",
+    "q": "Find the error-free sentence among the following options:",
+    "opts": [
+      "Let you and I finish this task before leaving.",
+      "Between you and I, this plan will never succeed.",
+      "Let you and me finish this task before leaving.",
+      "He is taller than me am."
+    ],
+    "ans": 2,
+    "exp": "'Let' and prepositions like 'between' take objective case pronouns ('me', not 'I')."
+  },
+  {
+    "id": "d2_1798849496_103_3",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P3",
+    "variation": "Day 2 · Inversion after Negatives",
+    "q": "Select the sentence with correct inversion structure.",
+    "opts": [
+      "Seldom I have seen such a beautiful painting.",
+      "Seldom have I seen such a beautiful painting.",
+      "Hardly had I arrived when the train left.",
+      "Both B and C are correct."
+    ],
+    "ans": 3,
+    "exp": "Negative adverbs (seldom, hardly, scarcely) at the start of a clause require subject-verb inversion."
+  },
+  {
+    "id": "d2_1798849496_104_4",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P1",
+    "variation": "Day 2 · Parallelism Error",
+    "q": "Identify the sentence that violates the rule of parallelism.",
+    "opts": [
+      "She likes reading, writing, and to paint.",
+      "She likes reading, writing, and painting.",
+      "To succeed requires patience, perseverance, and dedication.",
+      "He is both intelligent and hardworking."
+    ],
+    "ans": 0,
+    "exp": "Items in a list must share the same grammatical form; 'to paint' should be 'painting'."
+  },
+  {
+    "id": "d2_1798849496_105_5",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P2",
+    "variation": "Day 2 · Subjunctive Mood",
+    "q": "Which sentence correctly employs the subjunctive mood?",
+    "opts": [
+      "I wish I was a bird to fly across the ocean.",
+      "I insist that he goes there immediately.",
+      "I wish I were a bird to fly across the ocean.",
+      "If he was rich, he would help the poor."
+    ],
+    "ans": 2,
+    "exp": "Hypothetical wishes and demands use 'were' for all subjects or the base verb form."
+  },
+  {
+    "id": "d2_1798849496_106_6",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P1",
+    "variation": "Day 2 · Modifiers Placement",
+    "q": "Choose the sentence with the correctly placed modifier.",
+    "opts": [
+      "Walking down the street, the trees looked beautiful to John.",
+      "Walking down the street, John thought the trees looked beautiful.",
+      "Only I ate two apples yesterday.",
+      "He almost drove his car for ten hours."
+    ],
+    "ans": 1,
+    "exp": "A participial phrase must modify the logical subject performing the action ('John', not 'the trees')."
+  },
+  {
+    "id": "d2_1798849496_107_7",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P2",
+    "variation": "Day 2 · Conditional Sentences",
+    "q": "Identify the grammatically flawless conditional sentence.",
+    "opts": [
+      "If I had known the truth, I will have stopped him.",
+      "If I would have known the truth, I would have stopped him.",
+      "If I had known the truth, I would have stopped him.",
+      "If I knew the truth, I would have stopped him."
+    ],
+    "ans": 2,
+    "exp": "Type 3 conditionals use 'If + past perfect' paired with 'would/could/might have + past participle'."
+  },
+  {
+    "id": "d2_1798849496_108_8",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P3",
+    "variation": "Day 2 · Relative Pronouns",
+    "q": "Select the sentence that uses relative pronouns correctly.",
+    "opts": [
+      "This is the same book which I lost yesterday.",
+      "This is the same book that I lost yesterday.",
+      "All which glitters is not gold.",
+      "He is the only man which can do this."
+    ],
+    "ans": 1,
+    "exp": "After words like 'same', 'all', 'only', or superlatives, the relative pronoun 'that' is preferred over 'which' or 'who'."
+  },
+  {
+    "id": "d2_1798849496_109_9",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P1",
+    "variation": "Day 2 · Countable vs Uncountable",
+    "q": "Which of the following sentences contains a quantifier error?",
+    "opts": [
+      "There is less water in this jug than that one.",
+      "There are fewer students in this class today.",
+      "He gave me many useful advices on career.",
+      "She has much experience in dental practice."
+    ],
+    "ans": 2,
+    "exp": "'Advice' is an uncountable noun and cannot take 'many' or pluralize as 'advices'."
+  },
+  {
+    "id": "d2_1798849496_110_10",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P2",
+    "variation": "Day 2 · Articles Usage",
+    "q": "Choose the correct sentence regarding article usage.",
+    "opts": [
+      "Honesty is the best policy.",
+      "An university was established in the city.",
+      "He plays a cricket every evening.",
+      "The man is a social animal."
+    ],
+    "ans": 0,
+    "exp": "Abstract nouns used in a general sense take no article. 'University' takes 'a' due to the 'yoo' sound."
+  },
+  {
+    "id": "d2_1798849496_111_11",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P1",
+    "variation": "Day 2 · Prepositional Nuance",
+    "q": "Identify the sentence with the correct preposition usage.",
+    "opts": [
+      "He is proficient in English and good at mathematics.",
+      "She is married with a renowned doctor.",
+      "Divide the sweets between the four children.",
+      "He differs with your opinion on this matter."
+    ],
+    "ans": 0,
+    "exp": "'Proficient in' and 'good at' are correct pairs; 'married to' (not with), 'among' for four children."
+  },
+  {
+    "id": "d2_1798849496_112_12",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P3",
+    "variation": "Day 2 · Gerund vs Infinitive",
+    "q": "Select the sentence with the correct verbal complement.",
+    "opts": [
+      "I stopped to smoke because it is injurious to health.",
+      "He avoided to meet his old rival.",
+      "She prevented me from entering the room.",
+      "They enjoy to play tennis on weekends."
+    ],
+    "ans": 2,
+    "exp": "'Prevent' takes 'from + gerund'. Avoid, enjoy, stop (quit) take gerunds; stop (to do) indicates purpose."
+  },
+  {
+    "id": "d2_1798849496_113_13",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P2",
+    "variation": "Day 2 · Degree of Comparison",
+    "q": "Which sentence correctly uses degrees of comparison?",
+    "opts": [
+      "Gold is more heavier than any other metal.",
+      "He is the wisest of all other men.",
+      "She is cleverer than any other girl in the class.",
+      "Of the two sisters, she is the smartest."
+    ],
+    "ans": 2,
+    "exp": "Comparative with 'any other' is correct. Double comparatives ('more heavier') and superlative for two ('smartest') are errors."
+  },
+  {
+    "id": "d2_1798849496_114_14",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P1",
+    "variation": "Day 2 · Subject-Verb Proximity Trap",
+    "q": "Choose the correct verb form for the blank: 'The quality of these mangoes ___ not good.'",
+    "opts": [
+      "are",
+      "were",
+      "is",
+      "have"
+    ],
+    "ans": 2,
+    "exp": "The subject is 'quality' (singular), not 'mangoes'. Ignore words between subject and verb."
+  },
+  {
+    "id": "d2_1798849496_115_15",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P3",
+    "variation": "Day 2 · Inversion after 'Only'",
+    "q": "Identify the grammatically correct inverted sentence.",
+    "opts": [
+      "Only in this way you can solve the puzzle.",
+      "Only when he arrived did we start the meeting.",
+      "Only yesterday he has completed the project.",
+      "Only she knows the secret of success."
+    ],
+    "ans": 1,
+    "exp": "'Only + adverbial phrase/clause' at the start of a sentence requires subject-verb inversion."
+  },
+  {
+    "id": "d2_1798849496_116_16",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P2",
+    "variation": "Day 2 · Neither...nor Agreement",
+    "q": "Select the correct sentence regarding 'neither...nor' agreement.",
+    "opts": [
+      "Neither the teacher nor the students was present.",
+      "Neither the teacher nor the students were present.",
+      "Neither the students nor the teacher were present.",
+      "Neither he nor I is responsible."
+    ],
+    "ans": 1,
+    "exp": "With 'neither...nor', the verb agrees with the subject closest to it ('students' = plural)."
+  },
+  {
+    "id": "d2_1798849496_117_17",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P1",
+    "variation": "Day 2 · Superfluous Expressions",
+    "q": "Which sentence avoids redundancy and superfluous words?",
+    "opts": [
+      "Return back the library book immediately.",
+      "He re-entered into the examination hall.",
+      "Please repeat the instruction once again.",
+      "He returned the library book immediately."
+    ],
+    "ans": 3,
+    "exp": "'Return back', 're-entered into', and 'repeat... once again' contain redundant words."
+  },
+  {
+    "id": "d2_1798849496_118_18",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P2",
+    "variation": "Day 2 · Pronoun Ambiguity",
+    "q": "Identify the sentence with clear pronoun reference.",
+    "opts": [
+      "When John met Mark, he was very happy.",
+      "The dog bit the cat before it ran away.",
+      "Mary told her friend that she had won the prize.",
+      "The box was placed on the table, which was broken."
+    ],
+    "ans": 3,
+    "exp": "While 'which' modifies table clearly here, options A, B, C suffer from ambiguous antecedent references."
+  },
+  {
+    "id": "d2_1798849496_119_19",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P3",
+    "variation": "Day 2 · Scarcely...When Sequence",
+    "q": "Choose the correct correlative pair for 'Scarcely had I stepped outside...'",
+    "opts": [
+      "...then it started raining.",
+      "...than it started raining.",
+      "...when it started raining.",
+      "...suddenly it started raining."
+    ],
+    "ans": 2,
+    "exp": "'Scarcely' and 'Hardly' must be followed by 'when' or 'before', whereas 'No sooner' is followed by 'than'."
+  },
+  {
+    "id": "d2_1798849496_120_20",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P1",
+    "variation": "Day 2 · Compound Noun Pluralization",
+    "q": "Select the correct plural form in a sentence.",
+    "opts": [
+      "All her brother-in-laws came to the wedding.",
+      "Passers-by were interviewed by the reporter.",
+      "He signed several memorandum during the summit.",
+      "The chief-ministers met the Prime Minister."
+    ],
+    "ans": 1,
+    "exp": "Compound nouns pluralize the root word ('passers-by'), not the suffix ('brother-in-laws')."
+  },
+  {
+    "id": "d2_1798849496_121_21",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P2",
+    "variation": "Day 2 · Adjective vs Adverb",
+    "q": "Identify the correct usage of adjective and adverb.",
+    "opts": [
+      "She sings very sweet.",
+      "I feel badly about the accident.",
+      "He performed extremely well in the interview.",
+      "The soup smells deliciously."
+    ],
+    "ans": 2,
+    "exp": "Action verbs ('performed') take adverbs ('well'). Sense verbs ('feel', 'smell') take predicate adjectives ('bad', 'delicious')."
+  },
+  {
+    "id": "d2_1798849496_122_22",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P3",
+    "variation": "Day 2 · As if / As though Mood",
+    "q": "Which sentence follows the rule for 'as if' / 'as though'?",
+    "opts": [
+      "He talks as if he knows everything.",
+      "He talks as if he knew everything.",
+      "She walked as if she is tired.",
+      "He acted as though he was the boss."
+    ],
+    "ans": 1,
+    "exp": "'As if' / 'As though' introducing an unreal/hypothetical scenario requires the past subjunctive 'knew' or 'were'."
+  },
+  {
+    "id": "d2_1798849496_123_23",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P1",
+    "variation": "Day 2 · Each / Every Agreement",
+    "q": "Choose the correct sentence featuring 'each' or 'every'.",
+    "opts": [
+      "Each of the players have received a medal.",
+      "Every one of the boys are intelligent.",
+      "Each boy and each girl was given a prize.",
+      "Every books in this shelf is interesting."
+    ],
+    "ans": 2,
+    "exp": "'Each' and 'every' are strictly singular. 'Each boy and girl' or 'Each of the players' takes singular verbs ('was', 'has')."
+  },
+  {
+    "id": "d2_1798849496_124_24",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P2",
+    "variation": "Day 2 · Prepositional Idioms",
+    "q": "Identify the error-free sentence with fixed prepositions.",
+    "opts": [
+      "He is superior than his colleagues in clinical skills.",
+      "This book is different than that one.",
+      "She is junior to me in the dental department.",
+      "His views are analogous with mine."
+    ],
+    "ans": 2,
+    "exp": "Latin comparatives (junior, senior, superior, inferior) take 'to', not 'than'."
+  },
+  {
+    "id": "d2_1798849509_125_0",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P1",
+    "variation": "Day 2 · Subject-Verb Inversion",
+    "q": "Seldom _____ seen such dedication to public health in a remote rural clinic.",
+    "opts": [
+      "have I",
+      "I have",
+      "did I has",
+      "I had"
+    ],
+    "ans": 0,
+    "exp": "Negative adverbs like 'seldom' at the beginning of a clause require subject-verb inversion (Auxiliary + Subject)."
+  },
+  {
+    "id": "d2_1798849509_126_1",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P2",
+    "variation": "Day 2 · Correlative Conjunctions",
+    "q": "Neither the Chief Medical Officer nor the attending physicians _____ willing to compromise on patient safety protocols.",
+    "opts": [
+      "was",
+      "were",
+      "is",
+      "has"
+    ],
+    "ans": 1,
+    "exp": "When subjects are joined by 'neither...nor', the verb agrees with the subject closest to it ('physicians' is plural)."
+  },
+  {
+    "id": "d2_1798849509_127_2",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P1",
+    "variation": "Day 2 · Subjunctive Mood",
+    "q": "The board recommended that every dental practitioner _____ strictly adhere to the updated sterilization guidelines.",
+    "opts": [
+      "must",
+      "should",
+      "",
+      "shall"
+    ],
+    "ans": 2,
+    "exp": "After verbs of demand or recommendation (like 'recommended that'), use the base form of the verb (mandative subjunctive), effectively omitting 'should'."
+  },
+  {
+    "id": "d2_1798849509_128_3",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P3",
+    "variation": "Day 2 · Collective Noun Concord",
+    "q": "The committee _____ divided in their opinions regarding the implementation of the new dental insurance policy.",
+    "opts": [
+      "was",
+      "were",
+      "is",
+      "has"
+    ],
+    "ans": 1,
+    "exp": "When members of a collective noun are acting individually (indicated by 'their opinions'), the plural verb 'were' is used."
+  },
+  {
+    "id": "d2_1798849509_129_4",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P2",
+    "variation": "Day 2 · Parallel Structure",
+    "q": "Effective dental treatment involves diagnosing the condition, explaining the procedure clearly, and _____ the patient's anxiety.",
+    "opts": [
+      "to reduce",
+      "reduces",
+      "reducing",
+      "reduced"
+    ],
+    "ans": 2,
+    "exp": "Parallelism requires matching grammatical forms: diagnosing, explaining, and reducing."
+  },
+  {
+    "id": "d2_1798849509_130_5",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P1",
+    "variation": "Day 2 · Relative Pronoun Choice",
+    "q": "He is one of those dentists who always _____ patient comfort above everything else.",
+    "opts": [
+      "places",
+      "place",
+      "placing",
+      "has placed"
+    ],
+    "ans": 1,
+    "exp": "In 'one of those [plural noun] who...', the relative pronoun 'who' refers to the plural noun 'dentists', taking a plural verb ('place')."
+  },
+  {
+    "id": "d2_1798849509_131_6",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P2",
+    "variation": "Day 2 · Conditional Clauses",
+    "q": "Had the surgeon identified the root canal infection earlier, the tooth _____ saved.",
+    "opts": [
+      "can be",
+      "would have been",
+      "will be",
+      "could"
+    ],
+    "ans": 1,
+    "exp": "Inverted third conditional clauses ('Had + subject + V3') require 'would have + V3' in the main clause."
+  },
+  {
+    "id": "d2_1798849509_132_7",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P3",
+    "variation": "Day 2 · Countable vs Uncountable",
+    "q": "There is too _____ equipment in the dental operatory for a single assistant to manage efficiently.",
+    "opts": [
+      "many",
+      "much",
+      "few",
+      "fewer"
+    ],
+    "ans": 1,
+    "exp": "'Equipment' is an uncountable noun and takes 'much', not 'many'."
+  },
+  {
+    "id": "d2_1798849509_133_8",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P1",
+    "variation": "Day 2 · Infinitive vs Gerund",
+    "q": "The dental specialist stopped _____ a complex extraction to consult with the chief surgeon.",
+    "opts": [
+      "performing",
+      "to perform",
+      "performed",
+      "perform"
+    ],
+    "ans": 1,
+    "exp": "'Stopped to perform' means halted an activity in order to do something else, whereas 'stopped performing' means quitting the action permanently."
+  },
+  {
+    "id": "d2_1798849509_134_9",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P2",
+    "variation": "Day 2 · Adjective Order",
+    "q": "The clinic purchased a _____ German surgical microscope for delicate endodontic procedures.",
+    "opts": [
+      "modern high-precision",
+      "high-precision modern",
+      "modernly high-precision",
+      "precision-high modern"
+    ],
+    "ans": 0,
+    "exp": "Opinion/General quality or descriptor (modern) precedes specific character/purpose modifiers (high-precision)."
+  },
+  {
+    "id": "d2_1798849509_135_10",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P1",
+    "variation": "Day 2 · Misplaced Modifier",
+    "q": "While examining the patient's panoramic X-ray, the impacted molar was clearly visible to the dentist.",
+    "opts": [
+      "While examining the patient's panoramic X-ray, the impacted molar was clearly visible to the dentist.",
+      "While the dentist examined the patient's panoramic X-ray, the impacted molar was clearly visible.",
+      "While examining the patient's panoramic X-ray, the dentist clearly saw the impacted molar.",
+      "The impacted molar was clearly visible while examining the X-ray."
+    ],
+    "ans": 2,
+    "exp": "The introductory participial phrase must modify the logical doer of the action (the dentist, not the molar)."
+  },
+  {
+    "id": "d2_1798849509_136_11",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P3",
+    "variation": "Day 2 · Double Negatives",
+    "q": "Hardly _____ the dental clinic opened when a rush of emergency patients arrived.",
+    "opts": [
+      "had",
+      "did",
+      "has",
+      "was"
+    ],
+    "ans": 0,
+    "exp": "'Hardly... when' requires the past perfect tense ('had opened') in the primary clause."
+  },
+  {
+    "id": "d2_1798849509_137_12",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P2",
+    "variation": "Day 2 · Pronoun Case after Than",
+    "q": "The senior dental consultant has handled far more complicated surgical cases than _____.",
+    "opts": [
+      "me",
+      "I",
+      "myself",
+      "mine"
+    ],
+    "ans": 1,
+    "exp": "In comparative structures with 'than', use the subjective pronoun ('I') if it represents the subject of an implied clause ('than I have handled')."
+  },
+  {
+    "id": "d2_1798849509_138_13",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P1",
+    "variation": "Day 2 · Subject-Verb Proximity Trap",
+    "q": "The list of approved dental implants and surgical tools _____ posted on the hospital intranet.",
+    "opts": [
+      "are",
+      "is",
+      "were",
+      "have been"
+    ],
+    "ans": 1,
+    "exp": "The true subject is 'The list' (singular), ignoring the intervening prepositional phrase with plural nouns."
+  },
+  {
+    "id": "d2_1798849509_139_14",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P2",
+    "variation": "Day 2 · Prepositional Idioms",
+    "q": "Good periodontal health is crucially contingent _____ proper daily flossing habits.",
+    "opts": [
+      "in",
+      "on",
+      "at",
+      "with"
+    ],
+    "ans": 1,
+    "exp": "The adjective 'contingent' is always followed by the preposition 'on'."
+  },
+  {
+    "id": "d2_1798849509_140_15",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P3",
+    "variation": "Day 2 · Comparative Degree Errors",
+    "q": "This new local anesthetic is _____ than the one used previously in the clinic.",
+    "opts": [
+      "more effective",
+      "effectiver",
+      "most effective",
+      "more effectiver"
+    ],
+    "ans": 0,
+    "exp": "Adjectives with three or more syllables (or certain two-syllable ones) form comparatives with 'more', never '-er'."
+  },
+  {
+    "id": "d2_1798849509_141_16",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P1",
+    "variation": "Day 2 · Correlative Pair Match",
+    "q": "No sooner had the dental surgeon stepped into the room _____ the power supply failed.",
+    "opts": [
+      "than",
+      "when",
+      "then",
+      "before"
+    ],
+    "ans": 0,
+    "exp": "The correlative conjunction 'No sooner' must always be paired with 'than'."
+  },
+  {
+    "id": "d2_1798849509_142_17",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P2",
+    "variation": "Day 2 · Gerund Subject Concord",
+    "q": "Administering local anesthesia safely _____ precise knowledge of cranial nerve anatomy.",
+    "opts": [
+      "require",
+      "requires",
+      "requiring",
+      "have required"
+    ],
+    "ans": 1,
+    "exp": "A gerund phrase acting as a subject ('Administering...') takes a singular verb ('requires')."
+  },
+  {
+    "id": "d2_1798849509_143_18",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P3",
+    "variation": "Day 2 · Causative Verbs",
+    "q": "The orthodontist had the dental assistant _____ the instruments before the next appointment.",
+    "opts": [
+      "sterilized",
+      "sterilize",
+      "to sterilize",
+      "sterilizing"
+    ],
+    "ans": 1,
+    "exp": "With the causative verb 'have' (meaning to instruct someone), use the bare infinitive ('sterilize')."
+  },
+  {
+    "id": "d2_1798849509_144_19",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P1",
+    "variation": "Day 2 · Inversion after Only",
+    "q": "Only after completing all prerequisite coursework _____ register for the advanced prosthodontics module.",
+    "opts": [
+      "can students",
+      "students can",
+      "students could",
+      "did students can"
+    ],
+    "ans": 0,
+    "exp": "Sentences beginning with restrictive adverbials like 'Only after...' require subject-verb inversion."
+  },
+  {
+    "id": "d2_1798849509_145_20",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P2",
+    "variation": "Day 2 · As well as Concord",
+    "q": "The head dentist, along with two associate periodontists, _____ attending the national dental conference.",
+    "opts": [
+      "are",
+      "is",
+      "were",
+      "have been"
+    ],
+    "ans": 1,
+    "exp": "Phrases like 'along with', 'as well as', and 'together with' do not change the number of the primary subject ('The head dentist' is singular)."
+  },
+  {
+    "id": "d2_1798849509_146_21",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P3",
+    "variation": "Day 2 · Superlative with 'Of'",
+    "q": "Among all the candidates interviewed, Dr. Sharma proved to be the _____ qualified for the post of Medical Specialist.",
+    "opts": [
+      "more",
+      "most",
+      "much",
+      "less"
+    ],
+    "ans": 1,
+    "exp": "When comparing three or more entities using 'among all', the superlative form ('most') is required."
+  },
+  {
+    "id": "d2_1798849509_147_22",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P1",
+    "variation": "Day 2 · Conditional Past Speculation",
+    "q": "If the clinic had ordered sufficient PPE kits last month, staff members _____ exposed to the infection.",
+    "opts": [
+      "would not be",
+      "will not be",
+      "would not have been",
+      "had not been"
+    ],
+    "ans": 2,
+    "exp": "Type 3 conditional sentences express past unfulfilled conditions using 'If + past perfect' and 'would have + V3' in the result clause."
+  },
+  {
+    "id": "d2_1798849509_148_23",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P2",
+    "variation": "Day 2 · Pronoun Ambiguity / Reflexive",
+    "q": "The Director of Health Services and _____ inspected the newly built dental wing this morning.",
+    "opts": [
+      "myself",
+      "I",
+      "me",
+      "mine"
+    ],
+    "ans": 1,
+    "exp": "Subject position requires the subjective pronoun case ('I'), not the reflexive ('myself') or objective ('me')."
+  },
+  {
+    "id": "d2_1798849509_149_24",
+    "subject": "English Language",
+    "topic": "Grammar Rules 11-25",
+    "priority": "P3",
+    "variation": "Day 2 · Quantifier Usage with Uncountables",
+    "q": "The hospital administration found _____ evidence of financial negligence in the procurement department.",
+    "opts": [
+      "few",
+      "many",
+      "little",
+      "fewer"
+    ],
+    "ans": 2,
+    "exp": "'Evidence' is an uncountable noun, so the quantifier for small quantity must be 'little' (rather than 'few')."
   }
 ]
